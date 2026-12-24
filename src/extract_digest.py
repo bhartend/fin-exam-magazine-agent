@@ -19,7 +19,7 @@ from google.genai import types
 IST = pytz.timezone("Asia/Kolkata")
 REPO_ROOT = Path(__file__).resolve().parent.parent
 DATA_DAILY_DIR = REPO_ROOT / "data" / "daily"
-MODEL_NAME = "gemini-2.5-flash"
+MODEL_NAME = "gemini-3.5-flash-lite"
 
 LIST_SECTIONS = (
     "rbi_and_regulators",
