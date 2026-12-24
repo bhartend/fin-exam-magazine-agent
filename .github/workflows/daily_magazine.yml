@@ -1,0 +1,84 @@
+name: Daily FinExam Magazine
+
+on:
+  schedule:
+    # 14:00 UTC = 7:30 PM IST (Asia/Kolkata)
+    - cron: '0 14 * * *'
+  workflow_dispatch:
+    inputs:
+      target_date:
+        description: 'Optional target date (YYYY-MM-DD in IST). Leave empty for today.'
+        required: false
+        default: ''
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  build-daily-magazine:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Fetch daily RSS sources
+        env:
+          TARGET_DATE: ${{ inputs.target_date }}
+        run: |
+          if [ -n "$TARGET_DATE" ]; then
+            python src/fetch_sources.py --date "$TARGET_DATE"
+          else
+            python src/fetch_sources.py
+          fi
+
+      - name: Extract structured exam digest
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TARGET_DATE: ${{ inputs.target_date }}
+        run: |
+          if [ -n "$TARGET_DATE" ]; then
+            python src/extract_digest.py --date "$TARGET_DATE"
+          else
+            python src/extract_digest.py
+          fi
+
+      - name: Render print-ready A4 magazine
+        env:
+          TARGET_DATE: ${{ inputs.target_date }}
+        run: |
+          if [ -n "$TARGET_DATE" ]; then
+            python src/render_magazine.py --mode daily --date "$TARGET_DATE"
+          else
+            python src/render_magazine.py --mode daily
+          fi
+
+      - name: Commit and push daily artifacts
+        env:
+          TARGET_DATE: ${{ inputs.target_date }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add data/daily/ output/daily/
+
+          if git diff --cached --quiet; then
+            echo "No new changes in data/daily/ or output/daily/ to commit."
+            exit 0
+          fi
+
+          RUN_DATE="${TARGET_DATE:-$(TZ=Asia/Kolkata date +%F)}"
+          git commit -m "chore: publish daily FinExam digest for ${RUN_DATE}"
+          git push
