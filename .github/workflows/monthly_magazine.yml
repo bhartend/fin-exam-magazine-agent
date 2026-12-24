@@ -1,0 +1,74 @@
+name: Monthly FinExam Magazine
+
+on:
+  schedule:
+    # 15:00 UTC on the 1st of every month = 8:30 PM IST (Asia/Kolkata)
+    - cron: '0 15 1 * *'
+  workflow_dispatch:
+    inputs:
+      target_date:
+        description: 'Optional reference date (YYYY-MM-DD in IST). Leave empty for today (1st targets previous month).'
+        required: false
+        default: ''
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  build-monthly-magazine:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Build monthly roll-up digest
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TARGET_DATE: ${{ inputs.target_date }}
+        run: |
+          if [ -n "$TARGET_DATE" ]; then
+            python src/rollup_digest.py --mode monthly --date "$TARGET_DATE"
+          else
+            python src/rollup_digest.py --mode monthly
+          fi
+
+      - name: Render monthly A4 magazine
+        env:
+          TARGET_DATE: ${{ inputs.target_date }}
+        run: |
+          if [ -n "$TARGET_DATE" ]; then
+            python src/render_magazine.py --mode monthly --date "$TARGET_DATE"
+          else
+            python src/render_magazine.py --mode monthly
+          fi
+
+      - name: Commit and push monthly artifacts
+        env:
+          TARGET_DATE: ${{ inputs.target_date }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add data/monthly/ output/monthly/
+
+          if git diff --cached --quiet; then
+            echo "No new changes in data/monthly/ or output/monthly/ to commit."
+            exit 0
+          fi
+
+          RUN_DATE="${TARGET_DATE:-$(TZ=Asia/Kolkata date +%F)}"
+          git commit -m "chore: publish monthly FinExam magazine (${RUN_DATE})"
+          git push
