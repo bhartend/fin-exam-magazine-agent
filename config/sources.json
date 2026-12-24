@@ -1,0 +1,87 @@
+{
+  "tier_1": [
+    {
+      "id": "rbi_press_releases",
+      "name": "RBI Press Releases",
+      "url": "https://rbi.org.in/pressreleases_rss.xml",
+      "category": "monetary_policy_banking",
+      "authority": "Reserve Bank of India",
+      "enabled": true
+    },
+    {
+      "id": "rbi_notifications",
+      "name": "RBI Notifications",
+      "url": "https://rbi.org.in/notifications_rss.xml",
+      "category": "regulation_banking",
+      "authority": "Reserve Bank of India",
+      "enabled": true
+    },
+    {
+      "id": "sebi_press_releases",
+      "name": "SEBI Press Releases",
+      "url": "https://www.sebi.gov.in/sebirss.xml",
+      "category": "capital_markets_regulation",
+      "authority": "Securities and Exchange Board of India",
+      "notes": "Unified SEBI RSS feed containing press releases, circulars, and orders/rulings.",
+      "enabled": true
+    },
+    {
+      "id": "pib_finance_economy",
+      "name": "PIB Finance & Economy",
+      "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+      "category": "government_policy_economy",
+      "authority": "Press Information Bureau (Government of India)",
+      "notes": "Official PIB national Press Releases RSS feed (filter by Ministry of Finance and economy keywords). Note: RssMain.aspx currently returns Hindi titles alongside/instead of English even with Lang=1.",
+      "filter_keywords": [
+        "Ministry of Finance",
+        "finance",
+        "economy",
+        "economic",
+        "RBI",
+        "SEBI",
+        "GST",
+        "budget",
+        "inflation",
+        "GDP",
+        "banking",
+        "NBFC",
+        "insurance",
+        "fiscal",
+        "tax",
+        "monetary",
+        "FDI",
+        "MSME",
+        "disinvestment",
+        "cabinet"
+      ],
+      "enabled": true
+    }
+  ],
+  "tier_2": [
+    {
+      "id": "mint_economy",
+      "name": "Mint Economy",
+      "url": "https://www.livemint.com/rss/economy",
+      "category": "economy",
+      "authority": "Mint",
+      "enabled": true
+    },
+    {
+      "id": "mint_companies_banking",
+      "name": "Mint Companies & Banking",
+      "url": "https://www.livemint.com/rss/companies",
+      "category": "companies_banking",
+      "authority": "Mint",
+      "notes": "Mint does not expose a dedicated /rss/banking feed; /rss/companies is used here (https://www.livemint.com/rss/industry can also be added for broader banking coverage).",
+      "enabled": true
+    },
+    {
+      "id": "businessline_economy",
+      "name": "BusinessLine Economy",
+      "url": "https://www.thehindubusinessline.com/economy/feeder/default.rss",
+      "category": "economy",
+      "authority": "The Hindu BusinessLine",
+      "enabled": true
+    }
+  ]
+}
