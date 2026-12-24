@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FinExam Digest Archive — Daily, Weekly &amp; Monthly Editions</title>
+  <style>
+    :root {
+      --bg: #07090e;
+      --surface: #0f131b;
+      --surface-hover: #151b26;
+      --border: #1e2636;
+      --border-strong: #2d384f;
+      --text: #eef2f8;
+      --text-muted: #8b9bb4;
+      --text-dim: #64748b;
+      --amber: #f5b942;
+      --amber-soft: rgba(245, 185, 66, 0.12);
+      --teal: #2dd4bf;
+      --teal-soft: rgba(45, 212, 191, 0.12);
+      --indigo: #818cf8;
+      --indigo-soft: rgba(129, 140, 248, 0.12);
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      color-scheme: dark;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background:
+        radial-gradient(900px 420px at 85% -10%, rgba(245, 185, 66, 0.08), transparent 60%),
+        radial-gradient(700px 380px at 10% 0%, rgba(45, 212, 191, 0.07), transparent 55%),
+        var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      line-height: 1.5;
+      min-height: 100vh;
+    }
+
+    .mono {
+      font-family: var(--mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 40px 20px 56px;
+    }
+
+    /* Header */
+    .hero {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+
+    .kicker {
+      display: inline-block;
+      font-family: var(--mono);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--amber);
+      background: var(--amber-soft);
+      border: 1px solid rgba(245, 185, 66, 0.28);
+      padding: 3px 9px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    .title {
+      margin: 0;
+      font-size: clamp(26px, 4vw, 36px);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      line-height: 1.15;
+    }
+
+    .subtitle {
+      margin: 8px 0 0;
+      font-size: 14px;
+      color: var(--text-muted);
+      max-width: 600px;
+    }
+
+    .latest-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      color: #090b10;
+      background: var(--amber);
+      font-size: 13px;
+      font-weight: 650;
+      padding: 9px 15px;
+      border-radius: 8px;
+      white-space: nowrap;
+      transition: transform 0.14s ease, filter 0.14s ease;
+    }
+
+    .latest-btn:hover {
+      filter: brightness(1.06);
+      transform: translateY(-1px);
+    }
+
+    /* Stats Strip */
+    .stats-bar {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 36px;
+    }
+
+    .stat-tile {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color 0.14s ease;
+    }
+
+    .stat-tile:hover {
+      border-color: var(--border-strong);
+    }
+
+    .stat-value {
+      display: block;
+      font-family: var(--mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 26px;
+      font-weight: 700;
+      line-height: 1.15;
+      color: var(--text);
+    }
+
+    .stat-label {
+      display: block;
+      margin-top: 4px;
+      font-size: 11px;
+      font-family: var(--mono);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+    }
+
+    /* Sections */
+    .archive-section {
+      margin-bottom: 38px;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding-bottom: 12px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-title {
+      margin: 0;
+      font-size: 19px;
+      font-weight: 650;
+      letter-spacing: -0.015em;
+    }
+
+    .section-sub {
+      margin: 2px 0 0;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .section-count {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+    }
+
+    .accent-daily .section-count {
+      color: var(--amber);
+      border-color: rgba(245, 185, 66, 0.35);
+      background: var(--amber-soft);
+    }
+
+    .accent-weekly .section-count {
+      color: var(--teal);
+      border-color: rgba(45, 212, 191, 0.35);
+      background: var(--teal-soft);
+    }
+
+    .accent-monthly .section-count {
+      color: var(--indigo);
+      border-color: rgba(129, 140, 248, 0.35);
+      background: var(--indigo-soft);
+    }
+
+    /* Card Grid */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 12px;
+    }
+
+    .edition-card {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 15px 16px;
+      text-decoration: none;
+      color: inherit;
+      transition: background 0.14s ease, border-color 0.14s ease, transform 0.14s ease;
+    }
+
+    .edition-card:hover {
+      background: var(--surface-hover);
+      border-color: var(--border-strong);
+      transform: translateY(-2px);
+    }
+
+    .accent-daily .edition-card:hover {
+      border-color: rgba(245, 185, 66, 0.55);
+    }
+
+    .accent-weekly .edition-card:hover {
+      border-color: rgba(45, 212, 191, 0.55);
+    }
+
+    .accent-monthly .edition-card:hover {
+      border-color: rgba(129, 140, 248, 0.55);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .edition-id {
+      font-family: var(--mono);
+      font-variant-numeric: tabular-nums;
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+      letter-spacing: 0.01em;
+    }
+
+    .pill-latest {
+      font-family: var(--mono);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: var(--amber-soft);
+      color: var(--amber);
+      border: 1px solid rgba(245, 185, 66, 0.35);
+    }
+
+    .accent-weekly .pill-latest {
+      background: var(--teal-soft);
+      color: var(--teal);
+      border-color: rgba(45, 212, 191, 0.35);
+    }
+
+    .accent-monthly .pill-latest {
+      background: var(--indigo-soft);
+      color: var(--indigo);
+      border-color: rgba(129, 140, 248, 0.35);
+    }
+
+    .edition-label {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .card-bottom {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      font-size: 11.5px;
+      font-family: var(--mono);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .card-stats {
+      color: var(--text-dim);
+    }
+
+    .card-cta {
+      color: var(--text);
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .empty-state {
+      background: var(--surface);
+      border: 1px dashed var(--border-strong);
+      border-radius: 10px;
+      padding: 20px 18px;
+      font-size: 13px;
+      font-family: var(--mono);
+      color: var(--text-dim);
+    }
+
+    /* Footer */
+    .footer {
+      margin-top: 44px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 12px;
+      font-family: var(--mono);
+      font-variant-numeric: tabular-nums;
+      color: var(--text-dim);
+    }
+
+    @media (max-width: 680px) {
+      .container {
+        padding: 26px 14px 40px;
+      }
+      .stats-bar {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <div>
+        <span class="kicker">RBI Grade A &amp; B &bull; SBI PO &bull; NABARD &bull; SEBI</span>
+        <h1 class="title">FinExam Digest Archive</h1>
+        <p class="subtitle">
+          Read and print every zero-hallucination Daily, Weekly, and Monthly A4 current affairs edition from one index.
+        </p>
+      </div>
+      <a class="latest-btn" href="daily/2026-12-24.html">Latest Daily: <span class="mono">2026-12-24</span> &#8599;</a>
+    </header>
+
+    <nav class="stats-bar" aria-label="Archive counts">
+      <a class="stat-tile" href="#daily">
+        <span class="stat-value">1</span>
+        <span class="stat-label">Daily Editions</span>
+      </a>
+      <a class="stat-tile" href="#weekly">
+        <span class="stat-value">0</span>
+        <span class="stat-label">Weekly Revisions</span>
+      </a>
+      <a class="stat-tile" href="#monthly">
+        <span class="stat-value">0</span>
+        <span class="stat-label">Monthly Editions</span>
+      </a>
+      <div class="stat-tile">
+        <span class="stat-value">1</span>
+        <span class="stat-label">Total Published</span>
+      </div>
+    </nav>
+
+    <section class="archive-section accent-daily" id="daily">  <div class="section-head">    <div>      <h2 class="section-title">Daily Editions</h2>      <p class="section-sub">Daily banking, regulatory &amp; economy digests (A4 print-ready)</p>    </div>    <span class="section-count mono">01</span>  </div>  <div class="card-grid">
+        <a class="edition-card" href="daily/2026-12-24.html">  <div class="card-top">    <span class="edition-id">2026-12-24</span>    <span class="pill-latest">LATEST</span>  </div>  <div class="edition-label">Thu, 24 Dec 2026</div>  <div class="card-bottom">    <div class="card-stats">5 briefs &middot; 1 one-liner &middot; 10 MCQs</div>    <span class="card-cta">Open &amp; Print &#8599;</span>  </div></a>
+      </div></section>
+
+    <section class="archive-section accent-weekly" id="weekly">  <div class="section-head">    <div>      <h2 class="section-title">Weekly Revisions</h2>      <p class="section-sub">7-day consolidated roll-ups with 25 fresh revision MCQs</p>    </div>    <span class="section-count mono">00</span>  </div>  <div class="empty-state">No weekly revisions published yet.</div></section>
+
+    <section class="archive-section accent-monthly" id="monthly">  <div class="section-head">    <div>      <h2 class="section-title">Monthly Master Editions</h2>      <p class="section-sub">Full-month master magazines with 50 fresh revision MCQs</p>    </div>    <span class="section-count mono">00</span>  </div>  <div class="empty-state">No monthly master editions published yet.</div></section>
+
+    <footer class="footer">
+      <span>fin-exam-magazine-agent &bull; Print-ready A4 archive</span>
+      <span>Index updated: 2026-12-24 13:14 IST</span>
+    </footer>
+  </main>
+</body>
+</html>

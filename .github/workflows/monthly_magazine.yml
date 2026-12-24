@@ -55,6 +55,9 @@ jobs:
             python src/render_magazine.py --mode monthly
           fi
 
+      - name: Build GitHub Pages archive index
+        run: python src/build_index.py
+
       - name: Commit and push monthly artifacts
         env:
           TARGET_DATE: ${{ inputs.target_date }}
@@ -62,10 +65,10 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
 
-          git add data/monthly/ output/monthly/
+          git add data/monthly/ output/monthly/ output/index.html
 
           if git diff --cached --quiet; then
-            echo "No new changes in data/monthly/ or output/monthly/ to commit."
+            echo "No new changes in data/monthly/, output/monthly/, or output/index.html to commit."
             exit 0
           fi
 
