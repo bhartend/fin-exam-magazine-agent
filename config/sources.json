@@ -31,7 +31,7 @@
       "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
       "category": "government_policy_economy",
       "authority": "Press Information Bureau (Government of India)",
-      "notes": "Official PIB national Press Releases RSS feed (filter by Ministry of Finance and economy keywords). Note: RssMain.aspx currently returns Hindi titles alongside/instead of English even with Lang=1.",
+      "notes": "Official PIB national Press Releases RSS feed (kept Regid=3 because Regid=1 returned 0 items while Regid=3 returned 20). fetch_sources.py resolves dates and switches Hindi titles to the linked English view when available.",
       "filter_keywords": [
         "Ministry of Finance",
         "finance",

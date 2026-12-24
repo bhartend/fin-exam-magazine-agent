@@ -11,7 +11,7 @@ import time
 from datetime import datetime
 from pathlib import Path
 from typing import Any
-from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+from urllib.parse import parse_qsl, urlencode, urljoin, urlsplit, urlunsplit
 
 import feedparser
 import pytz
@@ -140,6 +140,13 @@ def parse_entry_datetime_ist(entry: Any) -> datetime | None:
     return None
 
 
+DEVANAGARI_RE = re.compile(r"[\u0900-\u097F]")
+
+
+def contains_devanagari(text: str | None) -> bool:
+    return bool(text and DEVANAGARI_RE.search(text))
+
+
 def is_pib_feed(feed: dict[str, Any]) -> bool:
     url = str(feed.get("url") or "").lower()
     return "pib.gov.in" in url or "rssmain.aspx" in url
@@ -158,9 +165,7 @@ def _parse_datetime_to_ist(raw_value: str) -> datetime | None:
     return dt.astimezone(IST)
 
 
-def parse_pib_datetime_from_html(html_bytes: bytes | str) -> datetime | None:
-    soup = BeautifulSoup(html_bytes, "html.parser")
-
+def _parse_pib_datetime_from_soup(soup: BeautifulSoup) -> datetime | None:
     # 1. Primary PIB timestamp element (English 'Posted On:' and Hindi 'प्रविष्टि तिथि:').
     pr_el = soup.find(id=re.compile(r"^PrDateTime$", re.I))
     if pr_el is not None:
@@ -196,8 +201,37 @@ def parse_pib_datetime_from_html(html_bytes: bytes | str) -> datetime | None:
     return None
 
 
-def fetch_pib_entry_datetime_ist(url: str) -> datetime | None:
-    """Fetch a PIB release page and extract its release datetime in IST."""
+def parse_pib_datetime_from_html(html_bytes: bytes | str) -> datetime | None:
+    soup = BeautifulSoup(html_bytes, "html.parser")
+    return _parse_pib_datetime_from_soup(soup)
+
+
+def extract_pib_english_link(soup: BeautifulSoup, base_url: str = "https://pib.gov.in/") -> str | None:
+    """Locate the English language view link on a Hindi PIB press release page."""
+    containers = soup.select("div.ReleaseLang") or [soup]
+    for container in containers:
+        for anchor in container.find_all("a", href=True):
+            label = re.sub(r"\s+", " ", anchor.get_text(" ", strip=True)).lower()
+            href = str(anchor.get("href") or "").strip()
+            if label == "english" and href:
+                resolved = urljoin(base_url, href)
+                if "pib.gov.in" in resolved.lower():
+                    return resolved
+    return None
+
+
+def extract_pib_title_from_soup(soup: BeautifulSoup) -> str | None:
+    """Extract a non-Devanagari English headline from a PIB release page."""
+    title_el = soup.find(id=re.compile(r"^Titleh2$", re.I)) or soup.find("h1") or soup.find("h2")
+    if title_el is None:
+        return None
+    title_text = re.sub(r"\s+", " ", title_el.get_text(" ", strip=True)).strip()
+    if title_text and not contains_devanagari(title_text):
+        return title_text
+    return None
+
+
+def fetch_pib_page_soup(url: str) -> BeautifulSoup | None:
     if not url or not url.strip():
         return None
     try:
@@ -207,9 +241,36 @@ def fetch_pib_entry_datetime_ist(url: str) -> datetime | None:
             timeout=PIB_REQUEST_TIMEOUT_SECONDS,
         )
         resp.raise_for_status()
-        return parse_pib_datetime_from_html(resp.content)
+        return BeautifulSoup(resp.content, "html.parser")
     except Exception:
         return None
+
+
+def fetch_pib_entry_datetime_ist(url: str) -> datetime | None:
+    """Fetch a PIB release page and extract its release datetime in IST."""
+    soup = fetch_pib_page_soup(url)
+    return _parse_pib_datetime_from_soup(soup) if soup is not None else None
+
+
+def resolve_pib_english_view(
+    soup: BeautifulSoup,
+    base_url: str,
+) -> tuple[str | None, str | None]:
+    """Return (english_title, english_url) from a PIB page or its linked English view."""
+    direct_title = extract_pib_title_from_soup(soup)
+    if direct_title:
+        return direct_title, base_url
+
+    english_url = extract_pib_english_link(soup, base_url=base_url)
+    if not english_url:
+        return None, None
+
+    time.sleep(PIB_REQUEST_DELAY_SECONDS)
+    en_soup = fetch_pib_page_soup(english_url)
+    if en_soup is None:
+        return None, None
+
+    return extract_pib_title_from_soup(en_soup), english_url
 
 
 def match_keywords(text: str, keywords: list[str]) -> list[str]:
@@ -268,13 +329,16 @@ def fetch_feed(
 
         for entry in entries:
             dt_ist = parse_entry_datetime_ist(entry)
-            if dt_ist is None and pib_feed:
-                entry_link = str(entry.get("link") or "").strip()
-                if entry_link:
-                    if pib_requests_made > 0:
-                        time.sleep(PIB_REQUEST_DELAY_SECONDS)
-                    dt_ist = fetch_pib_entry_datetime_ist(entry_link)
-                    pib_requests_made += 1
+            entry_link = str(entry.get("link") or "").strip()
+            pib_soup: BeautifulSoup | None = None
+
+            if dt_ist is None and pib_feed and entry_link:
+                if pib_requests_made > 0:
+                    time.sleep(PIB_REQUEST_DELAY_SECONDS)
+                pib_soup = fetch_pib_page_soup(entry_link)
+                pib_requests_made += 1
+                if pib_soup is not None:
+                    dt_ist = _parse_pib_datetime_from_soup(pib_soup)
 
             if dt_ist is None:
                 status["skipped_invalid_date"] += 1
@@ -285,14 +349,28 @@ def fetch_feed(
                 status["skipped_other_date"] += 1
                 continue
 
-            source_url = normalize_url(entry.get("link"))
+            title = clean_html(entry.get("title"))
+            effective_link = entry_link
+
+            if pib_feed and contains_devanagari(title) and entry_link:
+                if pib_soup is None:
+                    if pib_requests_made > 0:
+                        time.sleep(PIB_REQUEST_DELAY_SECONDS)
+                    pib_soup = fetch_pib_page_soup(entry_link)
+                    pib_requests_made += 1
+                if pib_soup is not None:
+                    en_title, en_url = resolve_pib_english_view(pib_soup, entry_link)
+                    if en_title:
+                        title = en_title
+                        if en_url:
+                            effective_link = en_url
+
+            source_url = normalize_url(effective_link)
             if source_url:
                 if source_url in seen_urls:
                     status["duplicates_removed"] += 1
                     continue
                 seen_urls.add(source_url)
-
-            title = clean_html(entry.get("title"))
             summary = clean_html(entry.get("summary") or entry.get("description"))
 
             item: dict[str, Any] = {

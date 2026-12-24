@@ -261,6 +261,7 @@ Strictly follow every rule below:
 3. DEDUPLICATION & CONSOLIDATION: Merge overlapping follow-ups only when citing the primary exact `source_url`; preserve the highest-value regulatory, policy, scheme, banking, macro, and appointment developments. Keep crisp `static_link` notes (HQ, tagline, Act/establishment year, or ministry).
 4. EXECUTIVE SUMMARY: Write a concise `executive_summary` (2–4 crisp sentences) highlighting the dominant policy/exam themes of the {mode} period, plus 3–6 short bullets in `key_themes`.
 5. REVISION MCQs: Generate a FRESH set of {mcq_target} high-yield exam-style revision MCQs (at least {min_multi} multi-statement questions using I., II., III.) based STRICTLY on the provided consolidated items. Each MCQ must include a concise 1-line `explanation`, `source_name`, `published_date`, and exact `source_url`. Never invent facts outside the provided input. If the total pool of source facts cannot support {mcq_target} non-repetitive grounded questions without hallucinating, generate as many accurate, distinct grounded questions as supported.
+6. STRICT ENGLISH-ONLY OUTPUT: Strictly English-only output — if any source item is in Hindi or contains Devanagari script, translate it accurately into crisp, exam-standard English and do not include Hindi text in any field (headline, title, summary, static_link, one_liners, mcqs, or explanation).
 
 Return ONLY valid JSON matching this exact schema:
 {{
