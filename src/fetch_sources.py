@@ -7,6 +7,7 @@ import argparse
 import json
 import re
 import sys
+import time
 from datetime import datetime
 from pathlib import Path
 from typing import Any
@@ -29,6 +30,26 @@ BROWSER_USER_AGENT = (
     "Chrome/131.0.0.0 Safari/537.36"
 )
 REQUEST_TIMEOUT_SECONDS = 15
+PIB_REQUEST_TIMEOUT_SECONDS = 10
+PIB_REQUEST_DELAY_SECONDS = 0.3
+
+PIB_DATE_REGEX = re.compile(
+    r"\b(\d{1,2}\s+[A-Za-z]{3,9}\s+\d{4}(?:\s+\d{1,2}:\d{2}(?::\d{2})?\s*(?:AM|PM)?)?)\b",
+    re.IGNORECASE,
+)
+PIB_POSTED_TEXT_REGEX = re.compile(
+    r"(?:Posted\s+On|प्रविष्टि\s+तिथि)\s*:?\s*(.{0,80})",
+    re.IGNORECASE | re.DOTALL,
+)
+PIB_META_KEYS = (
+    "article:published_time",
+    "pubdate",
+    "publishdate",
+    "date",
+    "dc.date",
+    "dc.date.issued",
+    "og:updated_time",
+)
 
 
 def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
@@ -119,6 +140,78 @@ def parse_entry_datetime_ist(entry: Any) -> datetime | None:
     return None
 
 
+def is_pib_feed(feed: dict[str, Any]) -> bool:
+    url = str(feed.get("url") or "").lower()
+    return "pib.gov.in" in url or "rssmain.aspx" in url
+
+
+def _parse_datetime_to_ist(raw_value: str) -> datetime | None:
+    cleaned = re.sub(r"\s+", " ", raw_value).strip()
+    if not cleaned:
+        return None
+    try:
+        dt = date_parser.parse(cleaned)
+    except (ValueError, TypeError, OverflowError):
+        return None
+    if dt.tzinfo is None or dt.tzinfo.utcoffset(dt) is None:
+        return IST.localize(dt)
+    return dt.astimezone(IST)
+
+
+def parse_pib_datetime_from_html(html_bytes: bytes | str) -> datetime | None:
+    soup = BeautifulSoup(html_bytes, "html.parser")
+
+    # 1. Primary PIB timestamp element (English 'Posted On:' and Hindi 'प्रविष्टि तिथि:').
+    pr_el = soup.find(id=re.compile(r"^PrDateTime$", re.I))
+    if pr_el is not None:
+        el_text = re.sub(r"\s+", " ", pr_el.get_text(" ", strip=True))
+        m = PIB_DATE_REGEX.search(el_text)
+        if m:
+            dt = _parse_datetime_to_ist(m.group(1))
+            if dt is not None:
+                return dt
+
+    # 2. Meta tags fallback.
+    for meta in soup.find_all("meta"):
+        key = str(meta.get("property") or meta.get("name") or "").strip().lower()
+        content = str(meta.get("content") or "").strip()
+        if key in PIB_META_KEYS and content:
+            dt = _parse_datetime_to_ist(content)
+            if dt is not None:
+                return dt
+            m = PIB_DATE_REGEX.search(content)
+            if m:
+                dt = _parse_datetime_to_ist(m.group(1))
+                if dt is not None:
+                    return dt
+
+    # 3. Visible text fallback looking for 'Posted On:' or 'प्रविष्टि तिथि:'.
+    full_text = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))
+    posted_match = PIB_POSTED_TEXT_REGEX.search(full_text)
+    if posted_match:
+        date_match = PIB_DATE_REGEX.search(posted_match.group(1))
+        if date_match:
+            return _parse_datetime_to_ist(date_match.group(1))
+
+    return None
+
+
+def fetch_pib_entry_datetime_ist(url: str) -> datetime | None:
+    """Fetch a PIB release page and extract its release datetime in IST."""
+    if not url or not url.strip():
+        return None
+    try:
+        resp = requests.get(
+            url.strip(),
+            headers={"User-Agent": BROWSER_USER_AGENT},
+            timeout=PIB_REQUEST_TIMEOUT_SECONDS,
+        )
+        resp.raise_for_status()
+        return parse_pib_datetime_from_html(resp.content)
+    except Exception:
+        return None
+
+
 def match_keywords(text: str, keywords: list[str]) -> list[str]:
     lowered = text.lower()
     return [kw for kw in keywords if kw.lower() in lowered]
@@ -131,6 +224,7 @@ def fetch_feed(
 ) -> tuple[list[dict[str, Any]], dict[str, Any]]:
     feed_id = feed.get("id", feed["name"])
     filter_keywords: list[str] | None = feed.get("filter_keywords")
+    pib_feed = is_pib_feed(feed)
 
     status: dict[str, Any] = {
         "id": feed_id,
@@ -150,6 +244,7 @@ def fetch_feed(
         status["keyword_unmatched_count"] = 0
 
     kept_items: list[dict[str, Any]] = []
+    pib_requests_made = 0
 
     try:
         resp = requests.get(
@@ -173,6 +268,14 @@ def fetch_feed(
 
         for entry in entries:
             dt_ist = parse_entry_datetime_ist(entry)
+            if dt_ist is None and pib_feed:
+                entry_link = str(entry.get("link") or "").strip()
+                if entry_link:
+                    if pib_requests_made > 0:
+                        time.sleep(PIB_REQUEST_DELAY_SECONDS)
+                    dt_ist = fetch_pib_entry_datetime_ist(entry_link)
+                    pib_requests_made += 1
+
             if dt_ist is None:
                 status["skipped_invalid_date"] += 1
                 continue
