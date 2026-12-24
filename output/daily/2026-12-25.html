@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"><title>FinExam Daily — Current Affairs Digest (2026-12-25)</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 14mm;
+    }
+
+    :root {
+      --navy: #0f2744;
+      --navy-mid: #1d3f6e;
+      --navy-soft: #eef3f9;
+      --gold: #b45309;
+      --gold-soft: #fef7ec;
+      --gold-border: #f0d3a2;
+      --teal: #0f6d66;
+      --teal-soft: #edf7f6;
+      --ink: #1a202c;
+      --muted: #4a5568;
+      --subtle: #718096;
+      --line: #d6dde6;
+      --bg: #ffffff;
+      --card-bg: #fafbfd;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: #e9edf2;
+      color: var(--ink);
+      font-family: "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 9.5pt;
+      line-height: 1.48;
+    }
+
+    .page-shell {
+      max-width: 210mm;
+      margin: 12px auto;
+      padding: 14mm;
+      background: var(--bg);
+      box-shadow: 0 2px 16px rgba(15, 39, 68, 0.10);
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+      }
+      .page-shell {
+        max-width: none;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+      .page-break-before {
+        page-break-before: always;
+        break-before: page;
+      }
+      a {
+        color: var(--navy-mid);
+      }
+    }
+
+    /* Header Banner */
+    .masthead {
+      background: var(--navy);
+      color: #ffffff;
+      padding: 16px 20px 14px;
+      border-bottom: 4px solid var(--gold);
+      border-radius: 4px 4px 0 0;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .masthead-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+      padding-bottom: 8px;
+      margin-bottom: 8px;
+    }
+
+    .magazine-title {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 18pt;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+      line-height: 1.18;
+    }
+
+    .edition-date {
+      font-size: 9pt;
+      font-weight: 600;
+      color: #f6d59c;
+      white-space: nowrap;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+    }
+
+    .masthead-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 8.2pt;
+      color: #dce6f2;
+    }
+
+    .exam-tags {
+      font-weight: 600;
+      letter-spacing: 0.4px;
+    }
+
+    .edition-label {
+      font-size: 7.8pt;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: #b7c8de;
+    }
+
+    /* Summary Strip */
+    .summary-strip {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      border: 1px solid var(--line);
+      border-top: none;
+      background: var(--navy-soft);
+      border-radius: 0 0 4px 4px;
+      margin-bottom: 16px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .summary-item {
+      padding: 8px 6px;
+      text-align: center;
+      border-right: 1px solid var(--line);
+    }
+
+    .summary-item:last-child {
+      border-right: none;
+    }
+
+    .summary-count {
+      display: block;
+      font-size: 14pt;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.15;
+    }
+
+    .summary-label {
+      display: block;
+      margin-top: 2px;
+      font-size: 7pt;
+      font-weight: 600;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.35px;
+    }
+
+    /* Empty Edition Banner */
+    .empty-edition-banner {
+      padding: 16px 18px;
+      margin-bottom: 16px;
+      background: var(--gold-soft);
+      border: 1px solid var(--gold-border);
+      border-left: 4px solid var(--gold);
+      border-radius: 3px;
+      color: var(--ink);
+      font-size: 9pt;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    /* Section Headings */
+    .section {
+      margin-bottom: 18px;
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid var(--navy);
+      padding-bottom: 4px;
+      margin: 0 0 10px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+
+    .section-title {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 12pt;
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: 0.15px;
+    }
+
+    .section-num {
+      display: inline-block;
+      min-width: 19px;
+      height: 19px;
+      line-height: 19px;
+      text-align: center;
+      background: var(--navy);
+      color: #ffffff;
+      font-family: "Inter", "Segoe UI", Arial, sans-serif;
+      font-size: 8.5pt;
+      font-weight: 700;
+      border-radius: 2px;
+      margin-right: 7px;
+      vertical-align: text-top;
+    }
+
+    .section-count-pill {
+      font-size: 7.5pt;
+      font-weight: 600;
+      color: var(--navy-mid);
+      background: var(--navy-soft);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 1px 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+
+    .section-empty {
+      padding: 10px 12px;
+      background: #f8f9fb;
+      border: 1px dashed var(--line);
+      border-radius: 3px;
+      color: var(--subtle);
+      font-size: 8.6pt;
+      font-style: italic;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    /* News Cards */
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--line);
+      border-left: 3.5px solid var(--navy-mid);
+      border-radius: 3px;
+      padding: 10px 12px 9px;
+      margin-bottom: 9px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .card.card-rbi {
+      border-left-color: var(--navy);
+      background: #ffffff;
+    }
+
+    .card.card-pib {
+      border-left-color: var(--gold);
+      background: #ffffff;
+    }
+
+    .card.card-econ {
+      border-left-color: var(--teal);
+      background: #ffffff;
+    }
+
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 5px;
+      margin-bottom: 5px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 7pt;
+      font-weight: 700;
+      padding: 1.5px 6px;
+      border-radius: 2px;
+      letter-spacing: 0.25px;
+      text-transform: uppercase;
+    }
+
+    .badge-source {
+      background: var(--navy);
+      color: #ffffff;
+    }
+
+    .card-pib .badge-source {
+      background: var(--gold);
+    }
+
+    .card-econ .badge-source {
+      background: var(--teal);
+    }
+
+    .badge-ref {
+      background: var(--gold-soft);
+      color: #8a3f07;
+      border: 1px solid var(--gold-border);
+      text-transform: none;
+    }
+
+    .badge-body {
+      background: var(--navy-soft);
+      color: var(--navy);
+      border: 1px solid #c5d3e6;
+      text-transform: none;
+    }
+
+    .card-index {
+      margin-left: auto;
+      font-size: 7.5pt;
+      font-weight: 700;
+      color: var(--subtle);
+    }
+
+    .card-headline {
+      margin: 0 0 6px;
+      font-size: 10.5pt;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.3;
+    }
+
+    .facts-box {
+      background: var(--navy-soft);
+      border: 1px solid #cad6e6;
+      border-radius: 2px;
+      padding: 6px 9px;
+      margin-bottom: 7px;
+    }
+
+    .card-pib .facts-box {
+      background: var(--gold-soft);
+      border-color: var(--gold-border);
+    }
+
+    .card-econ .facts-box {
+      background: var(--teal-soft);
+      border-color: #b7dbd8;
+    }
+
+    .facts-box-title {
+      font-size: 6.8pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.45px;
+      color: var(--muted);
+      margin-bottom: 3px;
+    }
+
+    .facts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 4px 10px;
+    }
+
+    .fact-cell {
+      font-size: 8.1pt;
+      line-height: 1.3;
+    }
+
+    .fact-label {
+      display: block;
+      font-size: 6.7pt;
+      font-weight: 600;
+      color: var(--subtle);
+      text-transform: uppercase;
+      letter-spacing: 0.25px;
+    }
+
+    .fact-value {
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .card-summary {
+      margin: 0 0 6px;
+      font-size: 8.9pt;
+      color: var(--ink);
+      text-align: left;
+    }
+
+    .static-link {
+      background: var(--gold-soft);
+      border-left: 2.5px solid var(--gold);
+      padding: 4px 8px;
+      font-size: 8pt;
+      color: #4a3518;
+      margin-bottom: 6px;
+      border-radius: 0 2px 2px 0;
+    }
+
+    .static-label {
+      font-weight: 700;
+      color: var(--gold);
+      text-transform: uppercase;
+      font-size: 7pt;
+      letter-spacing: 0.3px;
+    }
+
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      border-top: 1px dotted var(--line);
+      padding-top: 4px;
+      font-size: 7.4pt;
+      color: var(--subtle);
+    }
+
+    .source-link {
+      color: var(--navy-mid);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .source-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Rapid One-Liners */
+    .oneliner-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      border: 1px solid var(--line);
+      border-radius: 3px;
+    }
+
+    .oneliner-item {
+      display: flex;
+      gap: 9px;
+      padding: 6px 10px;
+      border-bottom: 1px solid #e6ebf1;
+      font-size: 8.6pt;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .oneliner-item:nth-child(even) {
+      background: #fafbfd;
+    }
+
+    .oneliner-item:last-child {
+      border-bottom: none;
+    }
+
+    .oneliner-num {
+      flex: 0 0 20px;
+      font-weight: 700;
+      color: var(--gold);
+      font-size: 8.3pt;
+    }
+
+    .oneliner-body {
+      flex: 1;
+    }
+
+    .oneliner-static {
+      display: block;
+      font-size: 7.6pt;
+      color: var(--muted);
+      margin-top: 1px;
+    }
+
+    .oneliner-src {
+      font-size: 7.2pt;
+      color: var(--subtle);
+      white-space: nowrap;
+      margin-left: 6px;
+    }
+
+    /* MCQs */
+    .mcq-card {
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--navy);
+      border-radius: 3px;
+      padding: 9px 11px 8px;
+      margin-bottom: 8px;
+      background: #ffffff;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .mcq-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 4px;
+    }
+
+    .mcq-qnum {
+      font-size: 8.2pt;
+      font-weight: 700;
+      color: var(--navy);
+      text-transform: uppercase;
+      letter-spacing: 0.35px;
+    }
+
+    .mcq-type {
+      font-size: 6.8pt;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 2px;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      background: var(--navy-soft);
+      color: var(--navy-mid);
+      border: 1px solid #c5d3e6;
+    }
+
+    .mcq-type.multi {
+      background: var(--gold-soft);
+      color: #8a3f07;
+      border-color: var(--gold-border);
+    }
+
+    .mcq-question {
+      margin: 0 0 6px;
+      font-size: 8.9pt;
+      font-weight: 600;
+      color: var(--ink);
+      white-space: pre-line;
+      line-height: 1.44;
+    }
+
+    .mcq-options {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 3px 12px;
+      font-size: 8.4pt;
+    }
+
+    .mcq-option {
+      display: flex;
+      gap: 5px;
+      color: var(--ink);
+    }
+
+    .opt-key {
+      font-weight: 700;
+      color: var(--navy);
+      flex: 0 0 auto;
+    }
+
+    /* Answer Key */
+    .answer-key-section {
+      margin-top: 14px;
+      padding-top: 10px;
+      border-top: 2px solid var(--navy);
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .answer-key-title {
+      margin: 0 0 8px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 10.8pt;
+      font-weight: 700;
+      color: var(--navy);
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+
+    .answer-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 8pt;
+    }
+
+    .answer-table th {
+      background: var(--navy);
+      color: #ffffff;
+      text-align: left;
+      padding: 5px 7px;
+      font-weight: 600;
+      font-size: 7.3pt;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+
+    .answer-table td {
+      padding: 5px 7px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+      line-height: 1.38;
+    }
+
+    .answer-table tr {
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .answer-table tr:nth-child(even) td {
+      background: #fafbfd;
+    }
+
+    .ans-pill {
+      display: inline-block;
+      min-width: 20px;
+      text-align: center;
+      font-weight: 700;
+      background: var(--teal-soft);
+      color: var(--teal);
+      border: 1px solid #b7dbd8;
+      border-radius: 2px;
+      padding: 0 5px;
+    }
+
+    /* Executive Summary (Weekly / Monthly) */
+    .exec-summary-box {
+      background: var(--navy-soft);
+      border: 1px solid #c5d3e6;
+      border-left: 4px solid var(--navy);
+      border-radius: 3px;
+      padding: 10px 14px;
+      margin-bottom: 16px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .exec-summary-title {
+      margin: 0 0 5px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 10.5pt;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .exec-summary-text {
+      margin: 0;
+      font-size: 8.9pt;
+      line-height: 1.48;
+      color: var(--ink);
+    }
+
+    .exec-themes-list {
+      margin: 6px 0 0;
+      padding-left: 16px;
+      font-size: 8.5pt;
+      color: var(--ink);
+      line-height: 1.42;
+    }
+
+    .exec-themes-list li {
+      margin-bottom: 2px;
+    }
+
+    /* Magazine Footer */
+    .doc-footer {
+      margin-top: 18px;
+      padding-top: 7px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 7.2pt;
+      color: var(--subtle);
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+  </style>
+</head>
+<body>
+  <div class="page-shell">
+    <!-- Header Banner -->
+    <header class="masthead">
+      <div class="masthead-top">
+        <h1 class="magazine-title">FinExam Daily — Current Affairs Digest</h1>
+        <span class="edition-date">Friday, 25 December 2026</span>
+      </div>
+      <div class="masthead-bottom">
+        <span class="exam-tags">RBI Grade A &amp; B &bull; SBI PO &bull; NABARD &bull; SEBI</span>
+        <span class="edition-label">
+          DAILY EDITION &bull; ID: 2026-12-25 &bull; Print-Ready A4
+        </span>
+      </div>
+    </header>
+
+    <!-- Summary Strip -->
+    <section class="summary-strip" aria-label="Edition summary counts">
+      <div class="summary-item">
+        <span class="summary-count">0</span>
+        <span class="summary-label">RBI / Regulators</span>
+      </div>
+      <div class="summary-item">
+        <span class="summary-count">0</span>
+        <span class="summary-label">PIB / Schemes</span>
+      </div>
+      <div class="summary-item">
+        <span class="summary-count">0</span>
+        <span class="summary-label">Banking / Economy</span>
+      </div>
+      <div class="summary-item">
+        <span class="summary-count">0</span>
+        <span class="summary-label">Reports / Appts</span>
+      </div>
+      <div class="summary-item">
+        <span class="summary-count">0</span>
+        <span class="summary-label">MCQs</span>
+      </div>
+    </section>
+
+
+    <div class="empty-edition-banner">
+      <strong>Empty Edition Notice:</strong> No exam-relevant developments met verification criteria for <strong>Friday, 25 December 2026</strong>. All sections are intentionally left blank to maintain zero-hallucination provenance.
+    </div>
+
+    <!-- Section 1: RBI & Financial Regulators -->
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title"><span class="section-num">1</span>RBI &amp; Financial Regulators</h2>
+        <span class="section-count-pill">0 items</span>
+      </div>
+        <div class="section-empty">No qualifying RBI or financial regulator updates recorded for this edition.</div>
+    </section>
+
+    <!-- Section 2: PIB & Government Schemes -->
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title"><span class="section-num">2</span>PIB &amp; Government Schemes</h2>
+        <span class="section-count-pill">0 items</span>
+      </div>
+        <div class="section-empty">No qualifying PIB releases or government scheme announcements recorded for this edition.</div>
+    </section>
+
+    <!-- Section 3: Banking & Economy Brief -->
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title"><span class="section-num">3</span>Banking &amp; Economy Brief</h2>
+        <span class="section-count-pill">0 items</span>
+      </div>
+        <div class="section-empty">No qualifying banking or macro-economy items recorded for this edition.</div>
+    </section>
+
+    <!-- Section 4: Reports, Indices & Appointments -->
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title"><span class="section-num">4</span>Reports, Indices &amp; Appointments</h2>
+        <span class="section-count-pill">0 items</span>
+      </div>
+        <div class="section-empty">No qualifying reports, indices, or key appointments recorded for this edition.</div>
+    </section>
+
+    <!-- Section 5: Rapid One-Liners -->
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title"><span class="section-num">5</span>Rapid One-Liners</h2>
+        <span class="section-count-pill">0 items</span>
+      </div>
+        <div class="section-empty">No rapid one-liners recorded for this edition.</div>
+    </section>
+
+    <!-- Section 6: Exam Practice MCQs + Answer Key -->
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title"><span class="section-num">6</span>Exam Practice: Multi-Statement &amp; Direct MCQs</h2>
+        <span class="section-count-pill">0 questions</span>
+      </div>
+        <div class="section-empty">No practice MCQs available for this edition.</div>
+    </section>
+
+    <footer class="doc-footer">
+      <span>FinExam Daily — Current Affairs Digest (Zero-Hallucination Verified Provenance)</span>
+      <span>Edition: 2026-12-25 &bull; Rendered: 2026-12-25 01:14 IST</span>
+    </footer>
+  </div>
+</body>
+</html>
