@@ -1,0 +1,112 @@
+{
+  "target_date": "2026-12-26",
+  "fetched_at_ist": "2026-12-26T01:01:48.936265+05:30",
+  "total_items": 1,
+  "feed_status": [
+    {
+      "id": "rbi_press_releases",
+      "name": "RBI Press Releases",
+      "tier": "Tier 1",
+      "url": "https://rbi.org.in/pressreleases_rss.xml",
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0,
+      "skipped_invalid_date": 0,
+      "skipped_other_date": 10,
+      "duplicates_removed": 0,
+      "error": null
+    },
+    {
+      "id": "rbi_notifications",
+      "name": "RBI Notifications",
+      "tier": "Tier 1",
+      "url": "https://rbi.org.in/notifications_rss.xml",
+      "status": "ok",
+      "raw_count": 10,
+      "kept_count": 0,
+      "skipped_invalid_date": 0,
+      "skipped_other_date": 10,
+      "duplicates_removed": 0,
+      "error": null
+    },
+    {
+      "id": "sebi_press_releases",
+      "name": "SEBI Press Releases",
+      "tier": "Tier 1",
+      "url": "https://www.sebi.gov.in/sebirss.xml",
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 0,
+      "skipped_invalid_date": 0,
+      "skipped_other_date": 30,
+      "duplicates_removed": 0,
+      "error": null
+    },
+    {
+      "id": "pib_finance_economy",
+      "name": "PIB Finance & Economy",
+      "tier": "Tier 1",
+      "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+      "status": "ok",
+      "raw_count": 20,
+      "kept_count": 0,
+      "skipped_invalid_date": 3,
+      "skipped_other_date": 17,
+      "duplicates_removed": 0,
+      "error": null,
+      "keyword_matched_count": 0,
+      "keyword_unmatched_count": 0
+    },
+    {
+      "id": "mint_economy",
+      "name": "Mint Economy",
+      "tier": "Tier 2",
+      "url": "https://www.livemint.com/rss/economy",
+      "status": "ok",
+      "raw_count": 35,
+      "kept_count": 0,
+      "skipped_invalid_date": 0,
+      "skipped_other_date": 35,
+      "duplicates_removed": 0,
+      "error": null
+    },
+    {
+      "id": "mint_companies_banking",
+      "name": "Mint Companies & Banking",
+      "tier": "Tier 2",
+      "url": "https://www.livemint.com/rss/companies",
+      "status": "ok",
+      "raw_count": 35,
+      "kept_count": 1,
+      "skipped_invalid_date": 0,
+      "skipped_other_date": 34,
+      "duplicates_removed": 0,
+      "error": null
+    },
+    {
+      "id": "businessline_economy",
+      "name": "BusinessLine Economy",
+      "tier": "Tier 2",
+      "url": "https://www.thehindubusinessline.com/economy/feeder/default.rss",
+      "status": "ok",
+      "raw_count": 60,
+      "kept_count": 0,
+      "skipped_invalid_date": 0,
+      "skipped_other_date": 60,
+      "duplicates_removed": 0,
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "source_name": "Mint Companies & Banking",
+      "tier": "Tier 2",
+      "category": "companies_banking",
+      "title": "Bengaluru Shoffr shutdown: What is Karnataka's EV road tax policy that CEO cites as trigger in cab startup’s collapse?",
+      "summary": "Bengaluru-based electric cab startup Shoffr shut down services in Bengaluru and Delhi in December after a cash crunch, failed fundraising and a shareholder dispute. Co-founder Vikas Bardia cited Karnataka’s EV road-tax change as a financial trigger.&nbsp;",
+      "published_date": "2026-12-26",
+      "published_time_ist": "00:11:44",
+      "source_url": "https://www.livemint.com/companies/news/bengaluru-shoffr-shutdown-what-is-karnatakas-ev-road-tax-policy-that-ceo-cites-as-trigger-in-cab-startup-s-collapse-11798222206836.html"
+    }
+  ]
+}
