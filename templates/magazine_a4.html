@@ -142,7 +142,70 @@
       box-shadow: 0 2px 16px rgba(15, 39, 68, 0.10);
     }
 
+    /* Screen-only Top Navigation Bar */
+    .no-print.nav-bar {
+      max-width: 210mm;
+      margin: 12px auto 0;
+      padding: 0 2px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 13px;
+      background: #101722;
+      color: #e6edf6;
+      border: 1px solid #263349;
+      border-radius: 999px;
+      font-size: 8.2pt;
+      font-weight: 600;
+      text-decoration: none;
+      letter-spacing: 0.15px;
+      transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+    }
+
+    .back-link:hover {
+      background: var(--navy);
+      border-color: var(--gold);
+      color: #f6d59c;
+    }
+
+    .print-hint-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 12px;
+      background: #ffffff;
+      color: var(--navy);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 8pt;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.14s ease, border-color 0.14s ease;
+    }
+
+    .print-hint-btn:hover {
+      background: var(--navy-soft);
+      border-color: var(--navy-mid);
+    }
+
+    @media (max-width: 216mm) {
+      .no-print.nav-bar {
+        padding: 0 10px;
+      }
+    }
+
     @media print {
+      .no-print {
+        display: none !important;
+      }
       body {
         background: #ffffff;
       }
@@ -778,6 +841,10 @@
   </style>
 </head>
 <body>
+  <nav class="no-print nav-bar" aria-label="Archive navigation">
+    <a class="back-link" href="../index.html">&larr; Back to Archive</a>
+    <button class="print-hint-btn" type="button" onclick="window.print()">&#128424; Print / Save A4 PDF</button>
+  </nav>
   <div class="page-shell">
     <!-- Header Banner -->
     <header class="masthead">
