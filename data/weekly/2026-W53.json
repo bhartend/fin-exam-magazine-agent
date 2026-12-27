@@ -1,0 +1,541 @@
+{
+  "mode": "weekly",
+  "edition_date": "2026-W53",
+  "edition_title": "FinExam Weekly — Current Affairs Review",
+  "period_label": "Week 53, 2026 (22 Dec 2026 – 28 Dec 2026)",
+  "executive_summary": "This week's regulatory and economic review highlights key monetary operations by the Reserve Bank of India, including underwriting auctions and money market metrics. Significant policy measures feature trade actions such as antidumping duties on mobile covers from China, alongside updates on infrastructure projects and private equity fundraising trends.",
+  "key_themes": [
+    "RBI Underwriting Auctions and Money Market Data",
+    "Trade Measures and Antidumping Duties",
+    "Infrastructure Projects and Financing",
+    "Private Equity and Startup Ecosystem Dynamics"
+  ],
+  "source_dates": [
+    "2026-12-24",
+    "2026-12-25",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-28"
+  ],
+  "source_days_count": 5,
+  "rbi_and_regulators": [
+    {
+      "headline": "Result of Underwriting Auction conducted on December 24, 2026",
+      "summary": "The Reserve Bank of India announced the cut-off rates for underwriting commission payable to Primary Dealers for Additional Competitive Underwriting (ACU) of Government securities totaling specific notified amounts across securities like 6.20% GS 2029, 6.57% GS 2033, 7.63% GS 2056, and 7.50% GOI SGrB 2056.",
+      "key_facts": {
+        "circular_ref": null,
+        "amount_outlay": "₹33,000 crore total notified amount",
+        "percentage_or_bps": null,
+        "effective_date": "2026-12-24",
+        "limit_or_threshold": null,
+        "committee_or_body": "Primary Dealers"
+      },
+      "static_link": "Headquarters: Mumbai, Established: April 1, 1935, Act: Reserve Bank of India Act, 1934",
+      "source_name": "RBI Press Releases",
+      "published_date": "2026-12-24",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248"
+    },
+    {
+      "headline": "Money Market Operations as on December 23, 2026",
+      "summary": "RBI released data on money market operations, showing total overnight segment volume at ₹6,88,862.41 crore with a weighted average rate of 6.03%, alongside Standing Deposit Facility (SDF) absorption of ₹1,28,735.00 crore at 5.75% and Marginal Standing Facility (MSF) at ₹58.00 crore.",
+      "key_facts": {
+        "circular_ref": null,
+        "amount_outlay": "₹6,88,862.41 crore",
+        "percentage_or_bps": "6.03%",
+        "effective_date": "2026-12-23",
+        "limit_or_threshold": null,
+        "committee_or_body": "Reserve Bank of India"
+      },
+      "static_link": "Headquarters: Mumbai, Established: April 1, 1935, Act: Reserve Bank of India Act, 1934",
+      "source_name": "RBI Press Releases",
+      "published_date": "2026-12-24",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247"
+    }
+  ],
+  "pib_and_schemes": [],
+  "banking_and_economy": [
+    {
+      "headline": "Electric cab startup Shoffr shuts down operations citing cash crunch and Karnataka EV road tax policy",
+      "summary": "Bengaluru-based electric cab startup Shoffr shut down services in Bengaluru and Delhi in December following a cash crunch, failed fundraising, a shareholder dispute, and financial pressure from Karnataka's EV road-tax policy changes.",
+      "key_facts": {
+        "circular_ref": null,
+        "amount_outlay": null,
+        "percentage_or_bps": null,
+        "effective_date": "December 2026",
+        "limit_or_threshold": null,
+        "committee_or_body": null
+      },
+      "static_link": null,
+      "source_name": "Mint Companies & Banking",
+      "published_date": "2026-12-26",
+      "source_url": "https://www.livemint.com/companies/news/bengaluru-shoffr-shutdown-what-is-karnatakas-ev-road-tax-policy-that-ceo-cites-as-trigger-in-cab-startup-s-collapse-11798222206836.html"
+    },
+    {
+      "headline": "PE firms line up $1-billion-plus funds to ramp up India bets",
+      "summary": "According to EY data for the first 11 months of 2026, there were seven billion-dollar-plus fundraises in India collectively raising $20 billion compared to $5.9 billion across four funds in the same period last year.",
+      "key_facts": {
+        "circular_ref": null,
+        "amount_outlay": "$20 billion",
+        "percentage_or_bps": null,
+        "effective_date": null,
+        "limit_or_threshold": null,
+        "committee_or_body": "EY"
+      },
+      "static_link": null,
+      "source_name": "Mint Companies & Banking",
+      "published_date": "2026-12-24",
+      "source_url": "https://www.livemint.com/companies/pe-firms-1-billion-plus-funds-ramp-up-india-bets-11798082616493.html"
+    },
+    {
+      "headline": "Govt imposes antidumping duty on mobile covers from China",
+      "summary": "The government has imposed an antidumping duty on mobile covers imported from China at $72 per 1,000 pieces for five years after DGTR found imports captured nearly half of the domestic market.",
+      "key_facts": {
+        "circular_ref": null,
+        "amount_outlay": "$72 per 1,000 pieces",
+        "percentage_or_bps": null,
+        "effective_date": null,
+        "limit_or_threshold": null,
+        "committee_or_body": "Directorate General of Trade Remedies (DGTR)"
+      },
+      "static_link": "Ministry of Commerce and Industry",
+      "source_name": "BusinessLine Economy",
+      "published_date": "2026-12-24",
+      "source_url": "https://www.thehindubusinessline.com/economy/govt-imposes-antidumping-duty-on-mobile-covers-from-china/article71851451.ece"
+    },
+    {
+      "headline": "National Highway projects in Tamil Nadu delayed; Chennai Port–Maduravoyal corridor pushed to 2029",
+      "summary": "A total of 719 km of national highway works worth ₹35,396 crore are currently under construction in Tamil Nadu, with the Chennai Port-Maduravoyal corridor delayed to 2029 due to land acquisition and statutory clearances.",
+      "key_facts": {
+        "circular_ref": null,
+        "amount_outlay": "₹35,396 crore",
+        "percentage_or_bps": null,
+        "effective_date": "2029",
+        "limit_or_threshold": "719 km",
+        "committee_or_body": null
+      },
+      "static_link": "Ministry of Road Transport and Highways",
+      "source_name": "BusinessLine Economy",
+      "published_date": "2026-12-24",
+      "source_url": "https://www.thehindubusinessline.com/news/national/national-highway-projects-in-tamil-nadu-delayed-chennai-portmaduravoyal-corridor-pushed-to-2029/article71851423.ece"
+    }
+  ],
+  "reports_indices_appointments": [],
+  "one_liners": [
+    {
+      "fact": "Electric cab startup Shoffr ceased operations in Bengaluru and Delhi in December due to a cash crunch, failed fundraising, and policy impacts from Karnataka's EV road tax.",
+      "static_link": null,
+      "source_name": "Mint Companies & Banking",
+      "published_date": "2026-12-26",
+      "source_url": "https://www.livemint.com/companies/news/bengaluru-shoffr-shutdown-what-is-karnatakas-ev-road-tax-policy-that-ceo-cites-as-trigger-in-cab-startup-s-collapse-11798222206836.html"
+    },
+    {
+      "fact": "DHL Express has doubled its SAF offtake agreement with SAF One, securing 500,000 metric tonnes of unblended sustainable aviation fuel from India over ten years.",
+      "static_link": null,
+      "source_name": "BusinessLine Economy",
+      "published_date": "2026-12-24",
+      "source_url": "https://www.thehindubusinessline.com/economy/logistics/dhl-express-doubles-saf-offtake-agreement-with-saf-one-securing-500000-metric-tonnes-from-india/article71851453.ece"
+    }
+  ],
+  "mcqs": [
+    {
+      "question_type": "multi_statement",
+      "question": "Consider the following statements regarding the RBI Underwriting Auction conducted on December 24, 2026:\nI. The total notified amount for the underwriting auction was ₹33,000 crore.\nII. The underwriting commission is payable to Primary Dealers for Additional Competitive Underwriting (ACU).\nIII. Securities included in the auction comprised 6.20% GS 2029 and 7.50% GOI SGrB 2056.\nWhich of the statements given above are correct?",
+      "options": {
+        "A": "I and II only",
+        "B": "II and III only",
+        "C": "I and III only",
+        "D": "I, II and III",
+        "E": "None of the above"
+      },
+      "answer": "D",
+      "explanation": "All three statements regarding the RBI underwriting auction details are correct as per the press release.",
+      "source_name": "RBI Press Releases",
+      "published_date": "2026-12-24",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248"
+    },
+    {
+      "question_type": "multi_statement",
+      "question": "Consider the following data regarding RBI Money Market Operations as on December 23, 2026:\nI. Total overnight segment volume was ₹6,88,862.41 crore.\nII. The weighted average rate for the overnight segment was 6.03%.\nIII. Standing Deposit Facility (SDF) absorption stood at ₹1,28,735.00 crore at an interest rate of 5.75%.\nWhich of the statements given above are correct?",
+      "options": {
+        "A": "I and II only",
+        "B": "II and III only",
+        "C": "I and III only",
+        "D": "I, II and III",
+        "E": "None of the above"
+      },
+      "answer": "D",
+      "explanation": "All provided money market operation metrics for volume, weighted average rate, and SDF absorption are accurate.",
+      "source_name": "RBI Press Releases",
+      "published_date": "2026-12-24",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247"
+    },
+    {
+      "question_type": "single_choice",
+      "question": "What was the Marginal Standing Facility (MSF) amount reported under the RBI Money Market Operations as on December 23, 2026?",
+      "options": {
+        "A": "₹58.00 crore",
+        "B": "₹128.00 crore",
+        "C": "₹5,750.00 crore",
+        "D": "₹6,030.00 crore",
+        "E": "₹1,28,735.00 crore"
+      },
+      "answer": "A",
+      "explanation": "The Marginal Standing Facility (MSF) was reported at ₹58.00 crore.",
+      "source_name": "RBI Press Releases",
+      "published_date": "2026-12-24",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247"
+    },
+    {
+      "question_type": "multi_statement",
+      "question": "Consider the following statements regarding the shutdown of the electric cab startup Shoffr:\nI. Shoffr ceased its services in Bengaluru and Delhi in December 2026.\nII. The collapse was triggered by a cash crunch, failed fundraising, and a shareholder dispute.\nIII. Financial pressures were also exacerbated by Karnataka's EV road-tax policy changes.\nWhich of the statements given above are correct?",
+      "options": {
+        "A": "I and II only",
+        "B": "II and III only",
+        "C": "I and III only",
+        "D": "I, II and III",
+        "E": "None of the above"
+      },
+      "answer": "D",
+      "explanation": "All factors citing Shoffr's shutdown in Bengaluru and Delhi are accurate.",
+      "source_name": "Mint Companies & Banking",
+      "published_date": "2026-12-26",
+      "source_url": "https://www.livemint.com/companies/news/bengaluru-shoffr-shutdown-what-is-karnatakas-ev-road-tax-policy-that-ceo-cites-as-trigger-in-cab-startup-s-collapse-11798222206836.html"
+    },
+    {
+      "question_type": "multi_statement",
+      "question": "Consider the following statements regarding PE fundraises in India according to EY data for the first 11 months of 2026:\nI. There were seven billion-dollar-plus fundraises.\nII. These funds collectively raised $20 billion.\nIII. In the same period last year, four funds raised $5.9 billion.\nWhich of the statements given above are correct?",
+      "options": {
+        "A": "I and II only",
+        "B": "II and III only",
+        "C": "I and III only",
+        "D": "I, II and III",
+        "E": "None of the above"
+      },
+      "answer": "D",
+      "explanation": "All statements regarding the EY data on PE fundraises are completely correct.",
+      "source_name": "Mint Companies & Banking",
+      "published_date": "2026-12-24",
+      "source_url": "https://www.livemint.com/companies/pe-firms-1-billion-plus-funds-ramp-up-india-bets-11798082616493.html"
+    },
+    {
+      "question_type": "single_choice",
+      "question": "What is the antidumping duty imposed by the government on mobile covers imported from China, and for how long?",
+      "options": {
+        "A": "$50 per 1,000 pieces for 3 years",
+        "B": "$72 per 1,000 pieces for 5 years",
+        "C": "$100 per 1,000 pieces for 5 years",
+        "D": "$72 per 1,000 pieces for 3 years",
+        "E": "$120 per 1,000 pieces for 10 years"
+      },
+      "answer": "B",
+      "explanation": "The antidumping duty is set at $72 per 1,000 pieces for a period of five years.",
+      "source_name": "BusinessLine Economy",
+      "published_date": "2026-12-24",
+      "source_url": "https://www.thehindubusinessline.com/economy/govt-imposes-antidumping-duty-on-mobile-covers-from-china/article71851451.ece"
+    },
+    {
+      "question_type": "single_choice",
+      "question": "Which authority recommended the antidumping duty on mobile covers imported from China after finding that imports captured nearly half of the domestic market?",
+      "options": {
+        "A": "Reserve Bank of India (RBI)",
+        "B": "Securities and Exchange Board of India (SEBI)",
+        "C": "Directorate General of Trade Remedies (DGTR)",
+        "D": "Competition Commission of India (CCI)",
+        "E": "NITI Aayog"
+      },
+      "answer": "C",
+      "explanation": "The Directorate General of Trade Remedies (DGTR) conducted the finding leading to the antidumping duty.",
+      "source_name": "BusinessLine Economy",
+      "published_date": "2026-12-24",
+      "source_url": "https://www.thehindubusinessline.com/economy/govt-imposes-antidumping-duty-on-mobile-covers-from-china/article71851451.ece"
+    },
+    {
+      "question_type": "multi_statement",
+      "question": "Consider the following statements regarding National Highway projects in Tamil Nadu:\nI. A total of 719 km of national highway works are currently under construction.\nII. The total worth of these highway works is ₹35,396 crore.\nIII. The Chennai Port–Maduravoyal corridor has been delayed to the year 2029.\nWhich of the statements given above are correct?",
+      "options": {
+        "A": "I and II only",
+        "B": "II and III only",
+        "C": "I and III only",
+        "D": "I, II and III",
+        "E": "None of the above"
+      },
+      "answer": "D",
+      "explanation": "All statements concerning National Highway projects and delays in Tamil Nadu are accurate.",
+      "source_name": "BusinessLine Economy",
+      "published_date": "2026-12-24",
+      "source_url": "https://www.thehindubusinessline.com/news/national/national-highway-projects-in-tamil-nadu-delayed-chennai-portmaduravoyal-corridor-pushed-to-2029/article71851423.ece"
+    },
+    {
+      "question_type": "single_choice",
+      "question": "What is the duration and quantity of the sustainable aviation fuel (SAF) agreement secured by DHL Express from India with SAF One?",
+      "options": {
+        "A": "5 years, 250,000 metric tonnes",
+        "B": "10 years, 500,000 metric tonnes",
+        "C": "10 years, 1 million metric tonnes",
+        "D": "7 years, 500,000 metric tonnes",
+        "E": "3 years, 100,000 metric tonnes"
+      },
+      "answer": "B",
+      "explanation": "DHL Express secured 500,000 metric tonnes of unblended sustainable aviation fuel from India over ten years.",
+      "source_name": "BusinessLine Economy",
+      "published_date": "2026-12-24",
+      "source_url": "https://www.thehindubusinessline.com/economy/logistics/dhl-express-doubles-saf-offtake-agreement-with-saf-one-securing-500000-metric-tonnes-from-india/article71851453.ece"
+    },
+    {
+      "question_type": "single_choice",
+      "question": "When was the Reserve Bank of India established?",
+      "options": {
+        "A": "April 1, 1935",
+        "B": "January 1, 1949",
+        "C": "April 1, 1947",
+        "D": "August 15, 1947",
+        "E": "July 12, 1982"
+      },
+      "answer": "A",
+      "explanation": "The Reserve Bank of India was established on April 1, 1935, under the Reserve Bank of India Act, 1934.",
+      "source_name": "RBI Press Releases",
+      "published_date": "2026-12-24",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248"
+    },
+    {
+      "question_type": "single_choice",
+      "question": "What is the total notified amount for the Government securities underwriting auction conducted on December 24, 2026?",
+      "options": {
+        "A": "₹20,000 crore",
+        "B": "₹25,000 crore",
+        "C": "₹33,000 crore",
+        "D": "₹50,000 crore",
+        "E": "₹1,00,000 crore"
+      },
+      "answer": "C",
+      "explanation": "The total notified amount for the underwriting auction was ₹33,000 crore.",
+      "source_name": "RBI Press Releases",
+      "published_date": "2026-12-24",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248"
+    },
+    {
+      "question_type": "single_choice",
+      "question": "What was the weighted average rate of the overnight segment volume in RBI's money market operations data released for December 23, 2026?",
+      "options": {
+        "A": "5.50%",
+        "B": "5.75%",
+        "C": "6.03%",
+        "D": "6.25%",
+        "E": "6.50%"
+      },
+      "answer": "C",
+      "explanation": "The weighted average rate for the overnight segment volume was 6.03%.",
+      "source_name": "RBI Press Releases",
+      "published_date": "2026-12-24",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247"
+    },
+    {
+      "question_type": "single_choice",
+      "question": "Which cities were affected by the shutdown of the electric cab startup Shoffr in December 2026?",
+      "options": {
+        "A": "Mumbai and Pune",
+        "B": "Bengaluru and Delhi",
+        "C": "Chennai and Hyderabad",
+        "D": "Gurugram and Noida",
+        "E": "Bengaluru and Mumbai"
+      },
+      "answer": "B",
+      "explanation": "Shoffr shut down services in Bengaluru and Delhi.",
+      "source_name": "Mint Companies & Banking",
+      "published_date": "2026-12-26",
+      "source_url": "https://www.livemint.com/companies/news/bengaluru-shoffr-shutdown-what-is-karnatakas-ev-road-tax-policy-that-ceo-cites-as-trigger-in-cab-startup-s-collapse-11798222206836.html"
+    },
+    {
+      "question_type": "single_choice",
+      "question": "According to EY data for the first 11 months of 2026, what was the total capital raised across seven billion-dollar-plus fundraises in India?",
+      "options": {
+        "A": "$5.9 billion",
+        "B": "$10 billion",
+        "C": "$15 billion",
+        "D": "$20 billion",
+        "E": "$25 billion"
+      },
+      "answer": "D",
+      "explanation": "Seven billion-dollar-plus fundraises collectively raised $20 billion in the first 11 months of 2026.",
+      "source_name": "Mint Companies & Banking",
+      "published_date": "2026-12-24",
+      "source_url": "https://www.livemint.com/companies/pe-firms-1-billion-plus-funds-ramp-up-india-bets-11798082616493.html"
+    },
+    {
+      "question_type": "single_choice",
+      "question": "What is the total cost of national highway projects currently under construction across 719 km in Tamil Nadu?",
+      "options": {
+        "A": "₹15,200 crore",
+        "B": "₹25,400 crore",
+        "C": "₹35,396 crore",
+        "D": "₹45,800 crore",
+        "E": "₹50,000 crore"
+      },
+      "answer": "C",
+      "explanation": "A total of 719 km of national highway works worth ₹35,396 crore are under construction in Tamil Nadu.",
+      "source_name": "BusinessLine Economy",
+      "published_date": "2026-12-24",
+      "source_url": "https://www.thehindubusinessline.com/news/national/national-highway-projects-in-tamil-nadu-delayed-chennai-portmaduravoyal-corridor-pushed-to-2029/article71851423.ece"
+    },
+    {
+      "question_type": "single_choice",
+      "question": "Until which year has the Chennai Port-Maduravoyal corridor project in Tamil Nadu been pushed due to land acquisition and statutory clearances?",
+      "options": {
+        "A": "2027",
+        "B": "2028",
+        "C": "2029",
+        "D": "2030",
+        "E": "2032"
+      },
+      "answer": "C",
+      "explanation": "The Chennai Port-Maduravoyal corridor project has been pushed to 2029.",
+      "source_name": "BusinessLine Economy",
+      "published_date": "2026-12-24",
+      "source_url": "https://www.thehindubusinessline.com/news/national/national-highway-projects-in-tamil-nadu-delayed-chennai-portmaduravoyal-corridor-pushed-to-2029/article71851423.ece"
+    },
+    {
+      "question_type": "single_choice",
+      "question": "What was the total Standing Deposit Facility (SDF) absorption amount reported in RBI's money market operations data as on December 23, 2026?",
+      "options": {
+        "A": "₹58.00 crore",
+        "B": "₹6,88,862.41 crore",
+        "C": "₹1,28,735.00 crore",
+        "D": "₹33,000 crore",
+        "E": "₹20,000 crore"
+      },
+      "answer": "C",
+      "explanation": "Standing Deposit Facility (SDF) absorption was ₹1,28,735.00 crore at 5.75%.",
+      "source_name": "RBI Press Releases",
+      "published_date": "2026-12-24",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247"
+    },
+    {
+      "question_type": "single_choice",
+      "question": "What is the total overnight segment volume recorded in the money market operations data released by RBI as on December 23, 2026?",
+      "options": {
+        "A": "₹1,28,735.00 crore",
+        "B": "₹33,000 crore",
+        "C": "₹6,88,862.41 crore",
+        "D": "₹35,396 crore",
+        "E": "₹58.00 crore"
+      },
+      "answer": "C",
+      "explanation": "Total overnight segment volume stood at ₹6,88,862.41 crore.",
+      "source_name": "RBI Press Releases",
+      "published_date": "2026-12-24",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247"
+    },
+    {
+      "question_type": "single_choice",
+      "question": "Under which Act is the Reserve Bank of India established and governed?",
+      "options": {
+        "A": "Banking Regulation Act, 1949",
+        "B": "Reserve Bank of India Act, 1934",
+        "C": "Companies Act, 2013",
+        "D": "SEBI Act, 1992",
+        "E": "Negotiable Instruments Act, 1881"
+      },
+      "answer": "B",
+      "explanation": "The Reserve Bank of India is established and operated under the Reserve Bank of India Act, 1934.",
+      "source_name": "RBI Press Releases",
+      "published_date": "2026-12-24",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248"
+    },
+    {
+      "question_type": "single_choice",
+      "question": "How many billion-dollar-plus fundraises were recorded in India during the first 11 months of 2025, according to EY data?",
+      "options": {
+        "A": "2 funds",
+        "B": "4 funds",
+        "C": "7 funds",
+        "D": "10 funds",
+        "E": "12 funds"
+      },
+      "answer": "B",
+      "explanation": "In the same period last year, there were four funds raising $5.9 billion.",
+      "source_name": "Mint Companies & Banking",
+      "published_date": "2026-12-24",
+      "source_url": "https://www.livemint.com/companies/pe-firms-1-billion-plus-funds-ramp-up-india-bets-11798082616493.html"
+    },
+    {
+      "question_type": "single_choice",
+      "question": "What total capital was raised across four billion-dollar-plus funds in India during the first 11 months of the previous year (prior to 2026)?",
+      "options": {
+        "A": "$2.5 billion",
+        "B": "$4.1 billion",
+        "C": "$5.9 billion",
+        "D": "$10.2 billion",
+        "E": "$20 billion"
+      },
+      "answer": "C",
+      "explanation": "Four funds raised $5.9 billion in the comparative period last year.",
+      "source_name": "Mint Companies & Banking",
+      "published_date": "2026-12-24",
+      "source_url": "https://www.livemint.com/companies/pe-firms-1-billion-plus-funds-ramp-up-india-bets-11798082616493.html"
+    },
+    {
+      "question_type": "single_choice",
+      "question": "What is the interest rate associated with the Standing Deposit Facility (SDF) absorption reported in the RBI money market data as on December 23, 2026?",
+      "options": {
+        "A": "5.50%",
+        "B": "5.75%",
+        "C": "6.03%",
+        "D": "6.25%",
+        "E": "6.50%"
+      },
+      "answer": "B",
+      "explanation": "The SDF absorption rate was 5.75%.",
+      "source_name": "RBI Press Releases",
+      "published_date": "2026-12-24",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247"
+    },
+    {
+      "question_type": "single_choice",
+      "question": "What is the total length of national highway projects under construction in Tamil Nadu that are experiencing delays?",
+      "options": {
+        "A": "500 km",
+        "B": "650 km",
+        "C": "719 km",
+        "D": "850 km",
+        "E": "1,000 km"
+      },
+      "answer": "C",
+      "explanation": "A total of 719 km of national highway works are under construction in Tamil Nadu.",
+      "source_name": "BusinessLine Economy",
+      "published_date": "2026-12-24",
+      "source_url": "https://www.thehindubusinessline.com/news/national/national-highway-projects-in-tamil-nadu-delayed-chennai-portmaduravoyal-corridor-pushed-to-2029/article71851423.ece"
+    },
+    {
+      "question_type": "single_choice",
+      "question": "Where is the headquarters of the Reserve Bank of India located?",
+      "options": {
+        "A": "New Delhi",
+        "B": "Mumbai",
+        "C": "Kolkata",
+        "D": "Chennai",
+        "E": "Bengaluru"
+      },
+      "answer": "B",
+      "explanation": "The headquarters of the Reserve Bank of India is located in Mumbai.",
+      "source_name": "RBI Press Releases",
+      "published_date": "2026-12-24",
+      "source_url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248"
+    },
+    {
+      "question_type": "single_choice",
+      "question": "Which sector's road-tax policy changes were cited by the CEO as a major trigger in the collapse and shutdown of startup Shoffr?",
+      "options": {
+        "A": "Traditional Diesel Cabs",
+        "B": "Electric Vehicles (EV)",
+        "C": "Hybrid Vehicles",
+        "D": "Commercial Freight Trucks",
+        "E": "Two-Wheeler Aggregators"
+      },
+      "answer": "B",
+      "explanation": "Karnataka's EV road tax policy changes were cited as a trigger in Shoffr's collapse.",
+      "source_name": "Mint Companies & Banking",
+      "published_date": "2026-12-26",
+      "source_url": "https://www.livemint.com/companies/news/bengaluru-shoffr-shutdown-what-is-karnatakas-ev-road-tax-policy-that-ceo-cites-as-trigger-in-cab-startup-s-collapse-11798222206836.html"
+    }
+  ]
+}

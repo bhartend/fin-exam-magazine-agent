@@ -1,0 +1,2061 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"><title>FinExam Weekly — Current Affairs Review (2026-W53)</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 14mm;
+    }
+
+    :root {
+      --navy: #0f2744;
+      --navy-mid: #1d3f6e;
+      --navy-soft: #eef3f9;
+      --gold: #b45309;
+      --gold-soft: #fef7ec;
+      --gold-border: #f0d3a2;
+      --teal: #0f6d66;
+      --teal-soft: #edf7f6;
+      --ink: #1a202c;
+      --muted: #4a5568;
+      --subtle: #718096;
+      --line: #d6dde6;
+      --bg: #ffffff;
+      --card-bg: #fafbfd;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background: #e9edf2;
+      color: var(--ink);
+      font-family: "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 9.5pt;
+      line-height: 1.48;
+    }
+
+    .page-shell {
+      max-width: 210mm;
+      margin: 12px auto;
+      padding: 14mm;
+      background: var(--bg);
+      box-shadow: 0 2px 16px rgba(15, 39, 68, 0.10);
+    }
+
+    /* Screen-only Top Navigation Bar */
+    .no-print.nav-bar {
+      max-width: 210mm;
+      margin: 12px auto 0;
+      padding: 0 2px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 13px;
+      background: #101722;
+      color: #e6edf6;
+      border: 1px solid #263349;
+      border-radius: 999px;
+      font-size: 8.2pt;
+      font-weight: 600;
+      text-decoration: none;
+      letter-spacing: 0.15px;
+      transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+    }
+
+    .back-link:hover {
+      background: var(--navy);
+      border-color: var(--gold);
+      color: #f6d59c;
+    }
+
+    .print-hint-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 12px;
+      background: #ffffff;
+      color: var(--navy);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 8pt;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.14s ease, border-color 0.14s ease;
+    }
+
+    .print-hint-btn:hover {
+      background: var(--navy-soft);
+      border-color: var(--navy-mid);
+    }
+
+    @media (max-width: 216mm) {
+      .no-print.nav-bar {
+        padding: 0 10px;
+      }
+    }
+
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #ffffff;
+      }
+      .page-shell {
+        max-width: none;
+        margin: 0;
+        padding: 0;
+        box-shadow: none;
+      }
+      .page-break-before {
+        page-break-before: always;
+        break-before: page;
+      }
+      a {
+        color: var(--navy-mid);
+      }
+    }
+
+    /* Header Banner */
+    .masthead {
+      background: var(--navy);
+      color: #ffffff;
+      padding: 16px 20px 14px;
+      border-bottom: 4px solid var(--gold);
+      border-radius: 4px 4px 0 0;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .masthead-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+      padding-bottom: 8px;
+      margin-bottom: 8px;
+    }
+
+    .magazine-title {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 18pt;
+      font-weight: 700;
+      letter-spacing: 0.2px;
+      line-height: 1.18;
+    }
+
+    .edition-date {
+      font-size: 9pt;
+      font-weight: 600;
+      color: #f6d59c;
+      white-space: nowrap;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+    }
+
+    .masthead-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      font-size: 8.2pt;
+      color: #dce6f2;
+    }
+
+    .exam-tags {
+      font-weight: 600;
+      letter-spacing: 0.4px;
+    }
+
+    .edition-label {
+      font-size: 7.8pt;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: #b7c8de;
+    }
+
+    /* Summary Strip */
+    .summary-strip {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      border: 1px solid var(--line);
+      border-top: none;
+      background: var(--navy-soft);
+      border-radius: 0 0 4px 4px;
+      margin-bottom: 16px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .summary-item {
+      padding: 8px 6px;
+      text-align: center;
+      border-right: 1px solid var(--line);
+    }
+
+    .summary-item:last-child {
+      border-right: none;
+    }
+
+    .summary-count {
+      display: block;
+      font-size: 14pt;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.15;
+    }
+
+    .summary-label {
+      display: block;
+      margin-top: 2px;
+      font-size: 7pt;
+      font-weight: 600;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.35px;
+    }
+
+    /* Empty Edition Banner */
+    .empty-edition-banner {
+      padding: 16px 18px;
+      margin-bottom: 16px;
+      background: var(--gold-soft);
+      border: 1px solid var(--gold-border);
+      border-left: 4px solid var(--gold);
+      border-radius: 3px;
+      color: var(--ink);
+      font-size: 9pt;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    /* Section Headings */
+    .section {
+      margin-bottom: 18px;
+    }
+
+    .section-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid var(--navy);
+      padding-bottom: 4px;
+      margin: 0 0 10px;
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+
+    .section-title {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 12pt;
+      font-weight: 700;
+      color: var(--navy);
+      letter-spacing: 0.15px;
+    }
+
+    .section-num {
+      display: inline-block;
+      min-width: 19px;
+      height: 19px;
+      line-height: 19px;
+      text-align: center;
+      background: var(--navy);
+      color: #ffffff;
+      font-family: "Inter", "Segoe UI", Arial, sans-serif;
+      font-size: 8.5pt;
+      font-weight: 700;
+      border-radius: 2px;
+      margin-right: 7px;
+      vertical-align: text-top;
+    }
+
+    .section-count-pill {
+      font-size: 7.5pt;
+      font-weight: 600;
+      color: var(--navy-mid);
+      background: var(--navy-soft);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 1px 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+
+    .section-empty {
+      padding: 10px 12px;
+      background: #f8f9fb;
+      border: 1px dashed var(--line);
+      border-radius: 3px;
+      color: var(--subtle);
+      font-size: 8.6pt;
+      font-style: italic;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    /* News Cards */
+    .card {
+      background: var(--card-bg);
+      border: 1px solid var(--line);
+      border-left: 3.5px solid var(--navy-mid);
+      border-radius: 3px;
+      padding: 10px 12px 9px;
+      margin-bottom: 9px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .card.card-rbi {
+      border-left-color: var(--navy);
+      background: #ffffff;
+    }
+
+    .card.card-pib {
+      border-left-color: var(--gold);
+      background: #ffffff;
+    }
+
+    .card.card-econ {
+      border-left-color: var(--teal);
+      background: #ffffff;
+    }
+
+    .card-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 5px;
+      margin-bottom: 5px;
+    }
+
+    .badge {
+      display: inline-block;
+      font-size: 7pt;
+      font-weight: 700;
+      padding: 1.5px 6px;
+      border-radius: 2px;
+      letter-spacing: 0.25px;
+      text-transform: uppercase;
+    }
+
+    .badge-source {
+      background: var(--navy);
+      color: #ffffff;
+    }
+
+    .card-pib .badge-source {
+      background: var(--gold);
+    }
+
+    .card-econ .badge-source {
+      background: var(--teal);
+    }
+
+    .badge-ref {
+      background: var(--gold-soft);
+      color: #8a3f07;
+      border: 1px solid var(--gold-border);
+      text-transform: none;
+    }
+
+    .badge-body {
+      background: var(--navy-soft);
+      color: var(--navy);
+      border: 1px solid #c5d3e6;
+      text-transform: none;
+    }
+
+    .card-index {
+      margin-left: auto;
+      font-size: 7.5pt;
+      font-weight: 700;
+      color: var(--subtle);
+    }
+
+    .card-headline {
+      margin: 0 0 6px;
+      font-size: 10.5pt;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1.3;
+    }
+
+    .facts-box {
+      background: var(--navy-soft);
+      border: 1px solid #cad6e6;
+      border-radius: 2px;
+      padding: 6px 9px;
+      margin-bottom: 7px;
+    }
+
+    .card-pib .facts-box {
+      background: var(--gold-soft);
+      border-color: var(--gold-border);
+    }
+
+    .card-econ .facts-box {
+      background: var(--teal-soft);
+      border-color: #b7dbd8;
+    }
+
+    .facts-box-title {
+      font-size: 6.8pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.45px;
+      color: var(--muted);
+      margin-bottom: 3px;
+    }
+
+    .facts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+      gap: 4px 10px;
+    }
+
+    .fact-cell {
+      font-size: 8.1pt;
+      line-height: 1.3;
+    }
+
+    .fact-label {
+      display: block;
+      font-size: 6.7pt;
+      font-weight: 600;
+      color: var(--subtle);
+      text-transform: uppercase;
+      letter-spacing: 0.25px;
+    }
+
+    .fact-value {
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    .card-summary {
+      margin: 0 0 6px;
+      font-size: 8.9pt;
+      color: var(--ink);
+      text-align: left;
+    }
+
+    .static-link {
+      background: var(--gold-soft);
+      border-left: 2.5px solid var(--gold);
+      padding: 4px 8px;
+      font-size: 8pt;
+      color: #4a3518;
+      margin-bottom: 6px;
+      border-radius: 0 2px 2px 0;
+    }
+
+    .static-label {
+      font-weight: 700;
+      color: var(--gold);
+      text-transform: uppercase;
+      font-size: 7pt;
+      letter-spacing: 0.3px;
+    }
+
+    .card-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      border-top: 1px dotted var(--line);
+      padding-top: 4px;
+      font-size: 7.4pt;
+      color: var(--subtle);
+    }
+
+    .source-link {
+      color: var(--navy-mid);
+      font-weight: 600;
+      text-decoration: none;
+    }
+
+    .source-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Rapid One-Liners */
+    .oneliner-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      border: 1px solid var(--line);
+      border-radius: 3px;
+    }
+
+    .oneliner-item {
+      display: flex;
+      gap: 9px;
+      padding: 6px 10px;
+      border-bottom: 1px solid #e6ebf1;
+      font-size: 8.6pt;
+      line-height: 1.4;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .oneliner-item:nth-child(even) {
+      background: #fafbfd;
+    }
+
+    .oneliner-item:last-child {
+      border-bottom: none;
+    }
+
+    .oneliner-num {
+      flex: 0 0 20px;
+      font-weight: 700;
+      color: var(--gold);
+      font-size: 8.3pt;
+    }
+
+    .oneliner-body {
+      flex: 1;
+    }
+
+    .oneliner-static {
+      display: block;
+      font-size: 7.6pt;
+      color: var(--muted);
+      margin-top: 1px;
+    }
+
+    .oneliner-src {
+      font-size: 7.2pt;
+      color: var(--subtle);
+      white-space: nowrap;
+      margin-left: 6px;
+    }
+
+    /* MCQs */
+    .mcq-card {
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--navy);
+      border-radius: 3px;
+      padding: 9px 11px 8px;
+      margin-bottom: 8px;
+      background: #ffffff;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .mcq-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 4px;
+    }
+
+    .mcq-qnum {
+      font-size: 8.2pt;
+      font-weight: 700;
+      color: var(--navy);
+      text-transform: uppercase;
+      letter-spacing: 0.35px;
+    }
+
+    .mcq-type {
+      font-size: 6.8pt;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 2px;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+      background: var(--navy-soft);
+      color: var(--navy-mid);
+      border: 1px solid #c5d3e6;
+    }
+
+    .mcq-type.multi {
+      background: var(--gold-soft);
+      color: #8a3f07;
+      border-color: var(--gold-border);
+    }
+
+    .mcq-question {
+      margin: 0 0 6px;
+      font-size: 8.9pt;
+      font-weight: 600;
+      color: var(--ink);
+      white-space: pre-line;
+      line-height: 1.44;
+    }
+
+    .mcq-options {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 3px 12px;
+      font-size: 8.4pt;
+    }
+
+    .mcq-option {
+      display: flex;
+      gap: 5px;
+      color: var(--ink);
+    }
+
+    .opt-key {
+      font-weight: 700;
+      color: var(--navy);
+      flex: 0 0 auto;
+    }
+
+    /* Answer Key */
+    .answer-key-section {
+      margin-top: 14px;
+      padding-top: 10px;
+      border-top: 2px solid var(--navy);
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .answer-key-title {
+      margin: 0 0 8px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 10.8pt;
+      font-weight: 700;
+      color: var(--navy);
+      break-after: avoid;
+      page-break-after: avoid;
+    }
+
+    .answer-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 8pt;
+    }
+
+    .answer-table th {
+      background: var(--navy);
+      color: #ffffff;
+      text-align: left;
+      padding: 5px 7px;
+      font-weight: 600;
+      font-size: 7.3pt;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+
+    .answer-table td {
+      padding: 5px 7px;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+      line-height: 1.38;
+    }
+
+    .answer-table tr {
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .answer-table tr:nth-child(even) td {
+      background: #fafbfd;
+    }
+
+    .ans-pill {
+      display: inline-block;
+      min-width: 20px;
+      text-align: center;
+      font-weight: 700;
+      background: var(--teal-soft);
+      color: var(--teal);
+      border: 1px solid #b7dbd8;
+      border-radius: 2px;
+      padding: 0 5px;
+    }
+
+    /* Executive Summary (Weekly / Monthly) */
+    .exec-summary-box {
+      background: var(--navy-soft);
+      border: 1px solid #c5d3e6;
+      border-left: 4px solid var(--navy);
+      border-radius: 3px;
+      padding: 10px 14px;
+      margin-bottom: 16px;
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+
+    .exec-summary-title {
+      margin: 0 0 5px;
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 10.5pt;
+      font-weight: 700;
+      color: var(--navy);
+    }
+
+    .exec-summary-text {
+      margin: 0;
+      font-size: 8.9pt;
+      line-height: 1.48;
+      color: var(--ink);
+    }
+
+    .exec-themes-list {
+      margin: 6px 0 0;
+      padding-left: 16px;
+      font-size: 8.5pt;
+      color: var(--ink);
+      line-height: 1.42;
+    }
+
+    .exec-themes-list li {
+      margin-bottom: 2px;
+    }
+
+    /* Magazine Footer */
+    .doc-footer {
+      margin-top: 18px;
+      padding-top: 7px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-size: 7.2pt;
+      color: var(--subtle);
+      break-inside: avoid;
+      page-break-inside: avoid;
+    }
+  </style>
+</head>
+<body>
+  <nav class="no-print nav-bar" aria-label="Archive navigation">
+    <a class="back-link" href="../index.html">&larr; Back to Archive</a>
+    <button class="print-hint-btn" type="button" onclick="window.print()">&#128424; Print / Save A4 PDF</button>
+  </nav>
+  <div class="page-shell">
+    <!-- Header Banner -->
+    <header class="masthead">
+      <div class="masthead-top">
+        <h1 class="magazine-title">FinExam Weekly — Current Affairs Review</h1>
+        <span class="edition-date">Week 53, 2026 (22 Dec 2026 – 28 Dec 2026)</span>
+      </div>
+      <div class="masthead-bottom">
+        <span class="exam-tags">RBI Grade A &amp; B &bull; SBI PO &bull; NABARD &bull; SEBI</span>
+        <span class="edition-label">
+          WEEKLY EDITION &bull; ID: 2026-W53 &bull; 5 days consolidated &bull; Print-Ready A4
+        </span>
+      </div>
+    </header>
+
+    <!-- Summary Strip -->
+    <section class="summary-strip" aria-label="Edition summary counts">
+      <div class="summary-item">
+        <span class="summary-count">2</span>
+        <span class="summary-label">RBI / Regulators</span>
+      </div>
+      <div class="summary-item">
+        <span class="summary-count">0</span>
+        <span class="summary-label">PIB / Schemes</span>
+      </div>
+      <div class="summary-item">
+        <span class="summary-count">4</span>
+        <span class="summary-label">Banking / Economy</span>
+      </div>
+      <div class="summary-item">
+        <span class="summary-count">0</span>
+        <span class="summary-label">Reports / Appts</span>
+      </div>
+      <div class="summary-item">
+        <span class="summary-count">25</span>
+        <span class="summary-label">MCQs</span>
+      </div>
+    </section>
+
+    <section class="exec-summary-box" aria-label="Executive summary">
+      <h2 class="exec-summary-title">Executive Summary &amp; Key Themes</h2>
+      <p class="exec-summary-text">This week&#39;s regulatory and economic review highlights key monetary operations by the Reserve Bank of India, including underwriting auctions and money market metrics. Significant policy measures feature trade actions such as antidumping duties on mobile covers from China, alongside updates on infrastructure projects and private equity fundraising trends.</p>
+      <ul class="exec-themes-list">
+        <li>RBI Underwriting Auctions and Money Market Data</li>
+        <li>Trade Measures and Antidumping Duties</li>
+        <li>Infrastructure Projects and Financing</li>
+        <li>Private Equity and Startup Ecosystem Dynamics</li>
+      </ul>
+    </section>
+
+
+    <!-- Section 1: RBI & Financial Regulators -->
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title"><span class="section-num">1</span>RBI &amp; Financial Regulators</h2>
+        <span class="section-count-pill">2 items</span>
+      </div>
+          <article class="card card-rbi">
+    <div class="card-meta">
+      <span class="badge badge-source">RBI Press Releases</span>
+      <span class="badge badge-body">Primary Dealers</span>
+      <span class="card-index">#01</span>
+    </div>
+
+    <h3 class="card-headline">Result of Underwriting Auction conducted on December 24, 2026</h3>
+
+    <div class="facts-box">
+      <div class="facts-box-title">Key Thresholds, Dates &amp; Figures</div>
+      <div class="facts-grid">
+        <div class="fact-cell">
+          <span class="fact-label">Outlay / Amount</span>
+          <span class="fact-value">₹33,000 crore total notified amount</span>
+        </div>
+        <div class="fact-cell">
+          <span class="fact-label">Effective Date</span>
+          <span class="fact-value">2026-12-24</span>
+        </div>
+        <div class="fact-cell">
+          <span class="fact-label">Body / Committee</span>
+          <span class="fact-value">Primary Dealers</span>
+        </div>
+      </div>
+    </div>
+
+    <p class="card-summary">The Reserve Bank of India announced the cut-off rates for underwriting commission payable to Primary Dealers for Additional Competitive Underwriting (ACU) of Government securities totaling specific notified amounts across securities like 6.20% GS 2029, 6.57% GS 2033, 7.63% GS 2056, and 7.50% GOI SGrB 2056.</p>
+
+    <div class="static-link">
+      <span class="static-label">Static Link:</span> Headquarters: Mumbai, Established: April 1, 1935, Act: Reserve Bank of India Act, 1934
+    </div>
+
+    <div class="card-footer">
+      <span class="provenance">
+        Source: <strong>RBI Press Releases</strong> &bull; 2026-12-24
+      </span>
+      <a class="source-link" href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248" target="_blank" rel="noopener noreferrer">Read Official Source &#8599;</a>
+    </div>
+  </article>
+          <article class="card card-rbi">
+    <div class="card-meta">
+      <span class="badge badge-source">RBI Press Releases</span>
+      <span class="badge badge-body">Reserve Bank of India</span>
+      <span class="card-index">#02</span>
+    </div>
+
+    <h3 class="card-headline">Money Market Operations as on December 23, 2026</h3>
+
+    <div class="facts-box">
+      <div class="facts-box-title">Key Thresholds, Dates &amp; Figures</div>
+      <div class="facts-grid">
+        <div class="fact-cell">
+          <span class="fact-label">Outlay / Amount</span>
+          <span class="fact-value">₹6,88,862.41 crore</span>
+        </div>
+        <div class="fact-cell">
+          <span class="fact-label">Rate / % / bps</span>
+          <span class="fact-value">6.03%</span>
+        </div>
+        <div class="fact-cell">
+          <span class="fact-label">Effective Date</span>
+          <span class="fact-value">2026-12-23</span>
+        </div>
+        <div class="fact-cell">
+          <span class="fact-label">Body / Committee</span>
+          <span class="fact-value">Reserve Bank of India</span>
+        </div>
+      </div>
+    </div>
+
+    <p class="card-summary">RBI released data on money market operations, showing total overnight segment volume at ₹6,88,862.41 crore with a weighted average rate of 6.03%, alongside Standing Deposit Facility (SDF) absorption of ₹1,28,735.00 crore at 5.75% and Marginal Standing Facility (MSF) at ₹58.00 crore.</p>
+
+    <div class="static-link">
+      <span class="static-label">Static Link:</span> Headquarters: Mumbai, Established: April 1, 1935, Act: Reserve Bank of India Act, 1934
+    </div>
+
+    <div class="card-footer">
+      <span class="provenance">
+        Source: <strong>RBI Press Releases</strong> &bull; 2026-12-24
+      </span>
+      <a class="source-link" href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247" target="_blank" rel="noopener noreferrer">Read Official Source &#8599;</a>
+    </div>
+  </article>
+    </section>
+
+    <!-- Section 2: PIB & Government Schemes -->
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title"><span class="section-num">2</span>PIB &amp; Government Schemes</h2>
+        <span class="section-count-pill">0 items</span>
+      </div>
+        <div class="section-empty">No qualifying PIB releases or government scheme announcements recorded for this edition.</div>
+    </section>
+
+    <!-- Section 3: Banking & Economy Brief -->
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title"><span class="section-num">3</span>Banking &amp; Economy Brief</h2>
+        <span class="section-count-pill">4 items</span>
+      </div>
+          <article class="card card-econ">
+    <div class="card-meta">
+      <span class="badge badge-source">Mint Companies &amp; Banking</span>
+      <span class="card-index">#01</span>
+    </div>
+
+    <h3 class="card-headline">Electric cab startup Shoffr shuts down operations citing cash crunch and Karnataka EV road tax policy</h3>
+
+    <div class="facts-box">
+      <div class="facts-box-title">Key Thresholds, Dates &amp; Figures</div>
+      <div class="facts-grid">
+        <div class="fact-cell">
+          <span class="fact-label">Effective Date</span>
+          <span class="fact-value">December 2026</span>
+        </div>
+      </div>
+    </div>
+
+    <p class="card-summary">Bengaluru-based electric cab startup Shoffr shut down services in Bengaluru and Delhi in December following a cash crunch, failed fundraising, a shareholder dispute, and financial pressure from Karnataka&#39;s EV road-tax policy changes.</p>
+
+
+    <div class="card-footer">
+      <span class="provenance">
+        Source: <strong>Mint Companies &amp; Banking</strong> &bull; 2026-12-26
+      </span>
+      <a class="source-link" href="https://www.livemint.com/companies/news/bengaluru-shoffr-shutdown-what-is-karnatakas-ev-road-tax-policy-that-ceo-cites-as-trigger-in-cab-startup-s-collapse-11798222206836.html" target="_blank" rel="noopener noreferrer">Read Official Source &#8599;</a>
+    </div>
+  </article>
+          <article class="card card-econ">
+    <div class="card-meta">
+      <span class="badge badge-source">Mint Companies &amp; Banking</span>
+      <span class="badge badge-body">EY</span>
+      <span class="card-index">#02</span>
+    </div>
+
+    <h3 class="card-headline">PE firms line up $1-billion-plus funds to ramp up India bets</h3>
+
+    <div class="facts-box">
+      <div class="facts-box-title">Key Thresholds, Dates &amp; Figures</div>
+      <div class="facts-grid">
+        <div class="fact-cell">
+          <span class="fact-label">Outlay / Amount</span>
+          <span class="fact-value">$20 billion</span>
+        </div>
+        <div class="fact-cell">
+          <span class="fact-label">Body / Committee</span>
+          <span class="fact-value">EY</span>
+        </div>
+      </div>
+    </div>
+
+    <p class="card-summary">According to EY data for the first 11 months of 2026, there were seven billion-dollar-plus fundraises in India collectively raising $20 billion compared to $5.9 billion across four funds in the same period last year.</p>
+
+
+    <div class="card-footer">
+      <span class="provenance">
+        Source: <strong>Mint Companies &amp; Banking</strong> &bull; 2026-12-24
+      </span>
+      <a class="source-link" href="https://www.livemint.com/companies/pe-firms-1-billion-plus-funds-ramp-up-india-bets-11798082616493.html" target="_blank" rel="noopener noreferrer">Read Official Source &#8599;</a>
+    </div>
+  </article>
+          <article class="card card-econ">
+    <div class="card-meta">
+      <span class="badge badge-source">BusinessLine Economy</span>
+      <span class="badge badge-body">Directorate General of Trade Remedies (DGTR)</span>
+      <span class="card-index">#03</span>
+    </div>
+
+    <h3 class="card-headline">Govt imposes antidumping duty on mobile covers from China</h3>
+
+    <div class="facts-box">
+      <div class="facts-box-title">Key Thresholds, Dates &amp; Figures</div>
+      <div class="facts-grid">
+        <div class="fact-cell">
+          <span class="fact-label">Outlay / Amount</span>
+          <span class="fact-value">$72 per 1,000 pieces</span>
+        </div>
+        <div class="fact-cell">
+          <span class="fact-label">Body / Committee</span>
+          <span class="fact-value">Directorate General of Trade Remedies (DGTR)</span>
+        </div>
+      </div>
+    </div>
+
+    <p class="card-summary">The government has imposed an antidumping duty on mobile covers imported from China at $72 per 1,000 pieces for five years after DGTR found imports captured nearly half of the domestic market.</p>
+
+    <div class="static-link">
+      <span class="static-label">Static Link:</span> Ministry of Commerce and Industry
+    </div>
+
+    <div class="card-footer">
+      <span class="provenance">
+        Source: <strong>BusinessLine Economy</strong> &bull; 2026-12-24
+      </span>
+      <a class="source-link" href="https://www.thehindubusinessline.com/economy/govt-imposes-antidumping-duty-on-mobile-covers-from-china/article71851451.ece" target="_blank" rel="noopener noreferrer">Read Official Source &#8599;</a>
+    </div>
+  </article>
+          <article class="card card-econ">
+    <div class="card-meta">
+      <span class="badge badge-source">BusinessLine Economy</span>
+      <span class="card-index">#04</span>
+    </div>
+
+    <h3 class="card-headline">National Highway projects in Tamil Nadu delayed; Chennai Port–Maduravoyal corridor pushed to 2029</h3>
+
+    <div class="facts-box">
+      <div class="facts-box-title">Key Thresholds, Dates &amp; Figures</div>
+      <div class="facts-grid">
+        <div class="fact-cell">
+          <span class="fact-label">Outlay / Amount</span>
+          <span class="fact-value">₹35,396 crore</span>
+        </div>
+        <div class="fact-cell">
+          <span class="fact-label">Limit / Threshold</span>
+          <span class="fact-value">719 km</span>
+        </div>
+        <div class="fact-cell">
+          <span class="fact-label">Effective Date</span>
+          <span class="fact-value">2029</span>
+        </div>
+      </div>
+    </div>
+
+    <p class="card-summary">A total of 719 km of national highway works worth ₹35,396 crore are currently under construction in Tamil Nadu, with the Chennai Port-Maduravoyal corridor delayed to 2029 due to land acquisition and statutory clearances.</p>
+
+    <div class="static-link">
+      <span class="static-label">Static Link:</span> Ministry of Road Transport and Highways
+    </div>
+
+    <div class="card-footer">
+      <span class="provenance">
+        Source: <strong>BusinessLine Economy</strong> &bull; 2026-12-24
+      </span>
+      <a class="source-link" href="https://www.thehindubusinessline.com/news/national/national-highway-projects-in-tamil-nadu-delayed-chennai-portmaduravoyal-corridor-pushed-to-2029/article71851423.ece" target="_blank" rel="noopener noreferrer">Read Official Source &#8599;</a>
+    </div>
+  </article>
+    </section>
+
+    <!-- Section 4: Reports, Indices & Appointments -->
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title"><span class="section-num">4</span>Reports, Indices &amp; Appointments</h2>
+        <span class="section-count-pill">0 items</span>
+      </div>
+        <div class="section-empty">No qualifying reports, indices, or key appointments recorded for this edition.</div>
+    </section>
+
+    <!-- Section 5: Rapid One-Liners -->
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title"><span class="section-num">5</span>Rapid One-Liners</h2>
+        <span class="section-count-pill">2 items</span>
+      </div>
+        <ol class="oneliner-list">
+          <li class="oneliner-item">
+            <span class="oneliner-num">01.</span>
+            <div class="oneliner-body">
+              Electric cab startup Shoffr ceased operations in Bengaluru and Delhi in December due to a cash crunch, failed fundraising, and policy impacts from Karnataka&#39;s EV road tax.
+            </div>
+            <a class="source-link oneliner-src" href="https://www.livemint.com/companies/news/bengaluru-shoffr-shutdown-what-is-karnatakas-ev-road-tax-policy-that-ceo-cites-as-trigger-in-cab-startup-s-collapse-11798222206836.html" target="_blank" rel="noopener noreferrer">Mint Companies &amp; Banking &#8599;</a>
+          </li>
+          <li class="oneliner-item">
+            <span class="oneliner-num">02.</span>
+            <div class="oneliner-body">
+              DHL Express has doubled its SAF offtake agreement with SAF One, securing 500,000 metric tonnes of unblended sustainable aviation fuel from India over ten years.
+            </div>
+            <a class="source-link oneliner-src" href="https://www.thehindubusinessline.com/economy/logistics/dhl-express-doubles-saf-offtake-agreement-with-saf-one-securing-500000-metric-tonnes-from-india/article71851453.ece" target="_blank" rel="noopener noreferrer">BusinessLine Economy &#8599;</a>
+          </li>
+        </ol>
+    </section>
+
+    <!-- Section 6: Exam Practice MCQs + Answer Key -->
+    <section class="section">
+      <div class="section-header">
+        <h2 class="section-title"><span class="section-num">6</span>Exam Practice: Multi-Statement &amp; Direct MCQs</h2>
+        <span class="section-count-pill">25 questions</span>
+      </div>
+          <article class="mcq-card">
+            <div class="mcq-head">
+              <span class="mcq-qnum">Q1</span>
+              <span class="mcq-type multi">Multi-Statement</span>
+            </div>
+            <p class="mcq-question">Consider the following statements regarding the RBI Underwriting Auction conducted on December 24, 2026:
+I. The total notified amount for the underwriting auction was ₹33,000 crore.
+II. The underwriting commission is payable to Primary Dealers for Additional Competitive Underwriting (ACU).
+III. Securities included in the auction comprised 6.20% GS 2029 and 7.50% GOI SGrB 2056.
+Which of the statements given above are correct?</p>
+            <ul class="mcq-options">
+              <li class="mcq-option">
+                <span class="opt-key">(A)</span>
+                <span>I and II only</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(B)</span>
+                <span>II and III only</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(C)</span>
+                <span>I and III only</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(D)</span>
+                <span>I, II and III</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(E)</span>
+                <span>None of the above</span>
+              </li>
+            </ul>
+          </article>
+          <article class="mcq-card">
+            <div class="mcq-head">
+              <span class="mcq-qnum">Q2</span>
+              <span class="mcq-type multi">Multi-Statement</span>
+            </div>
+            <p class="mcq-question">Consider the following data regarding RBI Money Market Operations as on December 23, 2026:
+I. Total overnight segment volume was ₹6,88,862.41 crore.
+II. The weighted average rate for the overnight segment was 6.03%.
+III. Standing Deposit Facility (SDF) absorption stood at ₹1,28,735.00 crore at an interest rate of 5.75%.
+Which of the statements given above are correct?</p>
+            <ul class="mcq-options">
+              <li class="mcq-option">
+                <span class="opt-key">(A)</span>
+                <span>I and II only</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(B)</span>
+                <span>II and III only</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(C)</span>
+                <span>I and III only</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(D)</span>
+                <span>I, II and III</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(E)</span>
+                <span>None of the above</span>
+              </li>
+            </ul>
+          </article>
+          <article class="mcq-card">
+            <div class="mcq-head">
+              <span class="mcq-qnum">Q3</span>
+              <span class="mcq-type ">Direct</span>
+            </div>
+            <p class="mcq-question">What was the Marginal Standing Facility (MSF) amount reported under the RBI Money Market Operations as on December 23, 2026?</p>
+            <ul class="mcq-options">
+              <li class="mcq-option">
+                <span class="opt-key">(A)</span>
+                <span>₹58.00 crore</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(B)</span>
+                <span>₹128.00 crore</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(C)</span>
+                <span>₹5,750.00 crore</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(D)</span>
+                <span>₹6,030.00 crore</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(E)</span>
+                <span>₹1,28,735.00 crore</span>
+              </li>
+            </ul>
+          </article>
+          <article class="mcq-card">
+            <div class="mcq-head">
+              <span class="mcq-qnum">Q4</span>
+              <span class="mcq-type multi">Multi-Statement</span>
+            </div>
+            <p class="mcq-question">Consider the following statements regarding the shutdown of the electric cab startup Shoffr:
+I. Shoffr ceased its services in Bengaluru and Delhi in December 2026.
+II. The collapse was triggered by a cash crunch, failed fundraising, and a shareholder dispute.
+III. Financial pressures were also exacerbated by Karnataka&#39;s EV road-tax policy changes.
+Which of the statements given above are correct?</p>
+            <ul class="mcq-options">
+              <li class="mcq-option">
+                <span class="opt-key">(A)</span>
+                <span>I and II only</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(B)</span>
+                <span>II and III only</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(C)</span>
+                <span>I and III only</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(D)</span>
+                <span>I, II and III</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(E)</span>
+                <span>None of the above</span>
+              </li>
+            </ul>
+          </article>
+          <article class="mcq-card">
+            <div class="mcq-head">
+              <span class="mcq-qnum">Q5</span>
+              <span class="mcq-type multi">Multi-Statement</span>
+            </div>
+            <p class="mcq-question">Consider the following statements regarding PE fundraises in India according to EY data for the first 11 months of 2026:
+I. There were seven billion-dollar-plus fundraises.
+II. These funds collectively raised $20 billion.
+III. In the same period last year, four funds raised $5.9 billion.
+Which of the statements given above are correct?</p>
+            <ul class="mcq-options">
+              <li class="mcq-option">
+                <span class="opt-key">(A)</span>
+                <span>I and II only</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(B)</span>
+                <span>II and III only</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(C)</span>
+                <span>I and III only</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(D)</span>
+                <span>I, II and III</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(E)</span>
+                <span>None of the above</span>
+              </li>
+            </ul>
+          </article>
+          <article class="mcq-card">
+            <div class="mcq-head">
+              <span class="mcq-qnum">Q6</span>
+              <span class="mcq-type ">Direct</span>
+            </div>
+            <p class="mcq-question">What is the antidumping duty imposed by the government on mobile covers imported from China, and for how long?</p>
+            <ul class="mcq-options">
+              <li class="mcq-option">
+                <span class="opt-key">(A)</span>
+                <span>$50 per 1,000 pieces for 3 years</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(B)</span>
+                <span>$72 per 1,000 pieces for 5 years</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(C)</span>
+                <span>$100 per 1,000 pieces for 5 years</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(D)</span>
+                <span>$72 per 1,000 pieces for 3 years</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(E)</span>
+                <span>$120 per 1,000 pieces for 10 years</span>
+              </li>
+            </ul>
+          </article>
+          <article class="mcq-card">
+            <div class="mcq-head">
+              <span class="mcq-qnum">Q7</span>
+              <span class="mcq-type ">Direct</span>
+            </div>
+            <p class="mcq-question">Which authority recommended the antidumping duty on mobile covers imported from China after finding that imports captured nearly half of the domestic market?</p>
+            <ul class="mcq-options">
+              <li class="mcq-option">
+                <span class="opt-key">(A)</span>
+                <span>Reserve Bank of India (RBI)</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(B)</span>
+                <span>Securities and Exchange Board of India (SEBI)</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(C)</span>
+                <span>Directorate General of Trade Remedies (DGTR)</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(D)</span>
+                <span>Competition Commission of India (CCI)</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(E)</span>
+                <span>NITI Aayog</span>
+              </li>
+            </ul>
+          </article>
+          <article class="mcq-card">
+            <div class="mcq-head">
+              <span class="mcq-qnum">Q8</span>
+              <span class="mcq-type multi">Multi-Statement</span>
+            </div>
+            <p class="mcq-question">Consider the following statements regarding National Highway projects in Tamil Nadu:
+I. A total of 719 km of national highway works are currently under construction.
+II. The total worth of these highway works is ₹35,396 crore.
+III. The Chennai Port–Maduravoyal corridor has been delayed to the year 2029.
+Which of the statements given above are correct?</p>
+            <ul class="mcq-options">
+              <li class="mcq-option">
+                <span class="opt-key">(A)</span>
+                <span>I and II only</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(B)</span>
+                <span>II and III only</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(C)</span>
+                <span>I and III only</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(D)</span>
+                <span>I, II and III</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(E)</span>
+                <span>None of the above</span>
+              </li>
+            </ul>
+          </article>
+          <article class="mcq-card">
+            <div class="mcq-head">
+              <span class="mcq-qnum">Q9</span>
+              <span class="mcq-type ">Direct</span>
+            </div>
+            <p class="mcq-question">What is the duration and quantity of the sustainable aviation fuel (SAF) agreement secured by DHL Express from India with SAF One?</p>
+            <ul class="mcq-options">
+              <li class="mcq-option">
+                <span class="opt-key">(A)</span>
+                <span>5 years, 250,000 metric tonnes</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(B)</span>
+                <span>10 years, 500,000 metric tonnes</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(C)</span>
+                <span>10 years, 1 million metric tonnes</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(D)</span>
+                <span>7 years, 500,000 metric tonnes</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(E)</span>
+                <span>3 years, 100,000 metric tonnes</span>
+              </li>
+            </ul>
+          </article>
+          <article class="mcq-card">
+            <div class="mcq-head">
+              <span class="mcq-qnum">Q10</span>
+              <span class="mcq-type ">Direct</span>
+            </div>
+            <p class="mcq-question">When was the Reserve Bank of India established?</p>
+            <ul class="mcq-options">
+              <li class="mcq-option">
+                <span class="opt-key">(A)</span>
+                <span>April 1, 1935</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(B)</span>
+                <span>January 1, 1949</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(C)</span>
+                <span>April 1, 1947</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(D)</span>
+                <span>August 15, 1947</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(E)</span>
+                <span>July 12, 1982</span>
+              </li>
+            </ul>
+          </article>
+          <article class="mcq-card">
+            <div class="mcq-head">
+              <span class="mcq-qnum">Q11</span>
+              <span class="mcq-type ">Direct</span>
+            </div>
+            <p class="mcq-question">What is the total notified amount for the Government securities underwriting auction conducted on December 24, 2026?</p>
+            <ul class="mcq-options">
+              <li class="mcq-option">
+                <span class="opt-key">(A)</span>
+                <span>₹20,000 crore</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(B)</span>
+                <span>₹25,000 crore</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(C)</span>
+                <span>₹33,000 crore</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(D)</span>
+                <span>₹50,000 crore</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(E)</span>
+                <span>₹1,00,000 crore</span>
+              </li>
+            </ul>
+          </article>
+          <article class="mcq-card">
+            <div class="mcq-head">
+              <span class="mcq-qnum">Q12</span>
+              <span class="mcq-type ">Direct</span>
+            </div>
+            <p class="mcq-question">What was the weighted average rate of the overnight segment volume in RBI&#39;s money market operations data released for December 23, 2026?</p>
+            <ul class="mcq-options">
+              <li class="mcq-option">
+                <span class="opt-key">(A)</span>
+                <span>5.50%</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(B)</span>
+                <span>5.75%</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(C)</span>
+                <span>6.03%</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(D)</span>
+                <span>6.25%</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(E)</span>
+                <span>6.50%</span>
+              </li>
+            </ul>
+          </article>
+          <article class="mcq-card">
+            <div class="mcq-head">
+              <span class="mcq-qnum">Q13</span>
+              <span class="mcq-type ">Direct</span>
+            </div>
+            <p class="mcq-question">Which cities were affected by the shutdown of the electric cab startup Shoffr in December 2026?</p>
+            <ul class="mcq-options">
+              <li class="mcq-option">
+                <span class="opt-key">(A)</span>
+                <span>Mumbai and Pune</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(B)</span>
+                <span>Bengaluru and Delhi</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(C)</span>
+                <span>Chennai and Hyderabad</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(D)</span>
+                <span>Gurugram and Noida</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(E)</span>
+                <span>Bengaluru and Mumbai</span>
+              </li>
+            </ul>
+          </article>
+          <article class="mcq-card">
+            <div class="mcq-head">
+              <span class="mcq-qnum">Q14</span>
+              <span class="mcq-type ">Direct</span>
+            </div>
+            <p class="mcq-question">According to EY data for the first 11 months of 2026, what was the total capital raised across seven billion-dollar-plus fundraises in India?</p>
+            <ul class="mcq-options">
+              <li class="mcq-option">
+                <span class="opt-key">(A)</span>
+                <span>$5.9 billion</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(B)</span>
+                <span>$10 billion</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(C)</span>
+                <span>$15 billion</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(D)</span>
+                <span>$20 billion</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(E)</span>
+                <span>$25 billion</span>
+              </li>
+            </ul>
+          </article>
+          <article class="mcq-card">
+            <div class="mcq-head">
+              <span class="mcq-qnum">Q15</span>
+              <span class="mcq-type ">Direct</span>
+            </div>
+            <p class="mcq-question">What is the total cost of national highway projects currently under construction across 719 km in Tamil Nadu?</p>
+            <ul class="mcq-options">
+              <li class="mcq-option">
+                <span class="opt-key">(A)</span>
+                <span>₹15,200 crore</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(B)</span>
+                <span>₹25,400 crore</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(C)</span>
+                <span>₹35,396 crore</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(D)</span>
+                <span>₹45,800 crore</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(E)</span>
+                <span>₹50,000 crore</span>
+              </li>
+            </ul>
+          </article>
+          <article class="mcq-card">
+            <div class="mcq-head">
+              <span class="mcq-qnum">Q16</span>
+              <span class="mcq-type ">Direct</span>
+            </div>
+            <p class="mcq-question">Until which year has the Chennai Port-Maduravoyal corridor project in Tamil Nadu been pushed due to land acquisition and statutory clearances?</p>
+            <ul class="mcq-options">
+              <li class="mcq-option">
+                <span class="opt-key">(A)</span>
+                <span>2027</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(B)</span>
+                <span>2028</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(C)</span>
+                <span>2029</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(D)</span>
+                <span>2030</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(E)</span>
+                <span>2032</span>
+              </li>
+            </ul>
+          </article>
+          <article class="mcq-card">
+            <div class="mcq-head">
+              <span class="mcq-qnum">Q17</span>
+              <span class="mcq-type ">Direct</span>
+            </div>
+            <p class="mcq-question">What was the total Standing Deposit Facility (SDF) absorption amount reported in RBI&#39;s money market operations data as on December 23, 2026?</p>
+            <ul class="mcq-options">
+              <li class="mcq-option">
+                <span class="opt-key">(A)</span>
+                <span>₹58.00 crore</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(B)</span>
+                <span>₹6,88,862.41 crore</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(C)</span>
+                <span>₹1,28,735.00 crore</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(D)</span>
+                <span>₹33,000 crore</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(E)</span>
+                <span>₹20,000 crore</span>
+              </li>
+            </ul>
+          </article>
+          <article class="mcq-card">
+            <div class="mcq-head">
+              <span class="mcq-qnum">Q18</span>
+              <span class="mcq-type ">Direct</span>
+            </div>
+            <p class="mcq-question">What is the total overnight segment volume recorded in the money market operations data released by RBI as on December 23, 2026?</p>
+            <ul class="mcq-options">
+              <li class="mcq-option">
+                <span class="opt-key">(A)</span>
+                <span>₹1,28,735.00 crore</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(B)</span>
+                <span>₹33,000 crore</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(C)</span>
+                <span>₹6,88,862.41 crore</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(D)</span>
+                <span>₹35,396 crore</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(E)</span>
+                <span>₹58.00 crore</span>
+              </li>
+            </ul>
+          </article>
+          <article class="mcq-card">
+            <div class="mcq-head">
+              <span class="mcq-qnum">Q19</span>
+              <span class="mcq-type ">Direct</span>
+            </div>
+            <p class="mcq-question">Under which Act is the Reserve Bank of India established and governed?</p>
+            <ul class="mcq-options">
+              <li class="mcq-option">
+                <span class="opt-key">(A)</span>
+                <span>Banking Regulation Act, 1949</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(B)</span>
+                <span>Reserve Bank of India Act, 1934</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(C)</span>
+                <span>Companies Act, 2013</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(D)</span>
+                <span>SEBI Act, 1992</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(E)</span>
+                <span>Negotiable Instruments Act, 1881</span>
+              </li>
+            </ul>
+          </article>
+          <article class="mcq-card">
+            <div class="mcq-head">
+              <span class="mcq-qnum">Q20</span>
+              <span class="mcq-type ">Direct</span>
+            </div>
+            <p class="mcq-question">How many billion-dollar-plus fundraises were recorded in India during the first 11 months of 2025, according to EY data?</p>
+            <ul class="mcq-options">
+              <li class="mcq-option">
+                <span class="opt-key">(A)</span>
+                <span>2 funds</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(B)</span>
+                <span>4 funds</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(C)</span>
+                <span>7 funds</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(D)</span>
+                <span>10 funds</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(E)</span>
+                <span>12 funds</span>
+              </li>
+            </ul>
+          </article>
+          <article class="mcq-card">
+            <div class="mcq-head">
+              <span class="mcq-qnum">Q21</span>
+              <span class="mcq-type ">Direct</span>
+            </div>
+            <p class="mcq-question">What total capital was raised across four billion-dollar-plus funds in India during the first 11 months of the previous year (prior to 2026)?</p>
+            <ul class="mcq-options">
+              <li class="mcq-option">
+                <span class="opt-key">(A)</span>
+                <span>$2.5 billion</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(B)</span>
+                <span>$4.1 billion</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(C)</span>
+                <span>$5.9 billion</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(D)</span>
+                <span>$10.2 billion</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(E)</span>
+                <span>$20 billion</span>
+              </li>
+            </ul>
+          </article>
+          <article class="mcq-card">
+            <div class="mcq-head">
+              <span class="mcq-qnum">Q22</span>
+              <span class="mcq-type ">Direct</span>
+            </div>
+            <p class="mcq-question">What is the interest rate associated with the Standing Deposit Facility (SDF) absorption reported in the RBI money market data as on December 23, 2026?</p>
+            <ul class="mcq-options">
+              <li class="mcq-option">
+                <span class="opt-key">(A)</span>
+                <span>5.50%</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(B)</span>
+                <span>5.75%</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(C)</span>
+                <span>6.03%</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(D)</span>
+                <span>6.25%</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(E)</span>
+                <span>6.50%</span>
+              </li>
+            </ul>
+          </article>
+          <article class="mcq-card">
+            <div class="mcq-head">
+              <span class="mcq-qnum">Q23</span>
+              <span class="mcq-type ">Direct</span>
+            </div>
+            <p class="mcq-question">What is the total length of national highway projects under construction in Tamil Nadu that are experiencing delays?</p>
+            <ul class="mcq-options">
+              <li class="mcq-option">
+                <span class="opt-key">(A)</span>
+                <span>500 km</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(B)</span>
+                <span>650 km</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(C)</span>
+                <span>719 km</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(D)</span>
+                <span>850 km</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(E)</span>
+                <span>1,000 km</span>
+              </li>
+            </ul>
+          </article>
+          <article class="mcq-card">
+            <div class="mcq-head">
+              <span class="mcq-qnum">Q24</span>
+              <span class="mcq-type ">Direct</span>
+            </div>
+            <p class="mcq-question">Where is the headquarters of the Reserve Bank of India located?</p>
+            <ul class="mcq-options">
+              <li class="mcq-option">
+                <span class="opt-key">(A)</span>
+                <span>New Delhi</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(B)</span>
+                <span>Mumbai</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(C)</span>
+                <span>Kolkata</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(D)</span>
+                <span>Chennai</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(E)</span>
+                <span>Bengaluru</span>
+              </li>
+            </ul>
+          </article>
+          <article class="mcq-card">
+            <div class="mcq-head">
+              <span class="mcq-qnum">Q25</span>
+              <span class="mcq-type ">Direct</span>
+            </div>
+            <p class="mcq-question">Which sector&#39;s road-tax policy changes were cited by the CEO as a major trigger in the collapse and shutdown of startup Shoffr?</p>
+            <ul class="mcq-options">
+              <li class="mcq-option">
+                <span class="opt-key">(A)</span>
+                <span>Traditional Diesel Cabs</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(B)</span>
+                <span>Electric Vehicles (EV)</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(C)</span>
+                <span>Hybrid Vehicles</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(D)</span>
+                <span>Commercial Freight Trucks</span>
+              </li>
+              <li class="mcq-option">
+                <span class="opt-key">(E)</span>
+                <span>Two-Wheeler Aggregators</span>
+              </li>
+            </ul>
+          </article>
+
+        <!-- Answer Key & 1-Line Explanations -->
+        <div class="answer-key-section">
+          <h3 class="answer-key-title">Answer Key &amp; 1-Line Explanations</h3>
+          <table class="answer-table">
+            <thead>
+              <tr>
+                <th style="width: 7%;">Q#</th>
+                <th style="width: 9%;">Ans</th>
+                <th style="width: 64%;">Explanation</th>
+                <th style="width: 20%;">Source</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Q1</strong></td>
+                <td><span class="ans-pill">D</span></td>
+                <td>All three statements regarding the RBI underwriting auction details are correct as per the press release.</td>
+                <td>
+                  <a class="source-link" href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248" target="_blank" rel="noopener noreferrer">RBI Press Releases &#8599;</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Q2</strong></td>
+                <td><span class="ans-pill">D</span></td>
+                <td>All provided money market operation metrics for volume, weighted average rate, and SDF absorption are accurate.</td>
+                <td>
+                  <a class="source-link" href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247" target="_blank" rel="noopener noreferrer">RBI Press Releases &#8599;</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Q3</strong></td>
+                <td><span class="ans-pill">A</span></td>
+                <td>The Marginal Standing Facility (MSF) was reported at ₹58.00 crore.</td>
+                <td>
+                  <a class="source-link" href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247" target="_blank" rel="noopener noreferrer">RBI Press Releases &#8599;</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Q4</strong></td>
+                <td><span class="ans-pill">D</span></td>
+                <td>All factors citing Shoffr&#39;s shutdown in Bengaluru and Delhi are accurate.</td>
+                <td>
+                  <a class="source-link" href="https://www.livemint.com/companies/news/bengaluru-shoffr-shutdown-what-is-karnatakas-ev-road-tax-policy-that-ceo-cites-as-trigger-in-cab-startup-s-collapse-11798222206836.html" target="_blank" rel="noopener noreferrer">Mint Companies &amp; Banking &#8599;</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Q5</strong></td>
+                <td><span class="ans-pill">D</span></td>
+                <td>All statements regarding the EY data on PE fundraises are completely correct.</td>
+                <td>
+                  <a class="source-link" href="https://www.livemint.com/companies/pe-firms-1-billion-plus-funds-ramp-up-india-bets-11798082616493.html" target="_blank" rel="noopener noreferrer">Mint Companies &amp; Banking &#8599;</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Q6</strong></td>
+                <td><span class="ans-pill">B</span></td>
+                <td>The antidumping duty is set at $72 per 1,000 pieces for a period of five years.</td>
+                <td>
+                  <a class="source-link" href="https://www.thehindubusinessline.com/economy/govt-imposes-antidumping-duty-on-mobile-covers-from-china/article71851451.ece" target="_blank" rel="noopener noreferrer">BusinessLine Economy &#8599;</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Q7</strong></td>
+                <td><span class="ans-pill">C</span></td>
+                <td>The Directorate General of Trade Remedies (DGTR) conducted the finding leading to the antidumping duty.</td>
+                <td>
+                  <a class="source-link" href="https://www.thehindubusinessline.com/economy/govt-imposes-antidumping-duty-on-mobile-covers-from-china/article71851451.ece" target="_blank" rel="noopener noreferrer">BusinessLine Economy &#8599;</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Q8</strong></td>
+                <td><span class="ans-pill">D</span></td>
+                <td>All statements concerning National Highway projects and delays in Tamil Nadu are accurate.</td>
+                <td>
+                  <a class="source-link" href="https://www.thehindubusinessline.com/news/national/national-highway-projects-in-tamil-nadu-delayed-chennai-portmaduravoyal-corridor-pushed-to-2029/article71851423.ece" target="_blank" rel="noopener noreferrer">BusinessLine Economy &#8599;</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Q9</strong></td>
+                <td><span class="ans-pill">B</span></td>
+                <td>DHL Express secured 500,000 metric tonnes of unblended sustainable aviation fuel from India over ten years.</td>
+                <td>
+                  <a class="source-link" href="https://www.thehindubusinessline.com/economy/logistics/dhl-express-doubles-saf-offtake-agreement-with-saf-one-securing-500000-metric-tonnes-from-india/article71851453.ece" target="_blank" rel="noopener noreferrer">BusinessLine Economy &#8599;</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Q10</strong></td>
+                <td><span class="ans-pill">A</span></td>
+                <td>The Reserve Bank of India was established on April 1, 1935, under the Reserve Bank of India Act, 1934.</td>
+                <td>
+                  <a class="source-link" href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248" target="_blank" rel="noopener noreferrer">RBI Press Releases &#8599;</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Q11</strong></td>
+                <td><span class="ans-pill">C</span></td>
+                <td>The total notified amount for the underwriting auction was ₹33,000 crore.</td>
+                <td>
+                  <a class="source-link" href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248" target="_blank" rel="noopener noreferrer">RBI Press Releases &#8599;</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Q12</strong></td>
+                <td><span class="ans-pill">C</span></td>
+                <td>The weighted average rate for the overnight segment volume was 6.03%.</td>
+                <td>
+                  <a class="source-link" href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247" target="_blank" rel="noopener noreferrer">RBI Press Releases &#8599;</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Q13</strong></td>
+                <td><span class="ans-pill">B</span></td>
+                <td>Shoffr shut down services in Bengaluru and Delhi.</td>
+                <td>
+                  <a class="source-link" href="https://www.livemint.com/companies/news/bengaluru-shoffr-shutdown-what-is-karnatakas-ev-road-tax-policy-that-ceo-cites-as-trigger-in-cab-startup-s-collapse-11798222206836.html" target="_blank" rel="noopener noreferrer">Mint Companies &amp; Banking &#8599;</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Q14</strong></td>
+                <td><span class="ans-pill">D</span></td>
+                <td>Seven billion-dollar-plus fundraises collectively raised $20 billion in the first 11 months of 2026.</td>
+                <td>
+                  <a class="source-link" href="https://www.livemint.com/companies/pe-firms-1-billion-plus-funds-ramp-up-india-bets-11798082616493.html" target="_blank" rel="noopener noreferrer">Mint Companies &amp; Banking &#8599;</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Q15</strong></td>
+                <td><span class="ans-pill">C</span></td>
+                <td>A total of 719 km of national highway works worth ₹35,396 crore are under construction in Tamil Nadu.</td>
+                <td>
+                  <a class="source-link" href="https://www.thehindubusinessline.com/news/national/national-highway-projects-in-tamil-nadu-delayed-chennai-portmaduravoyal-corridor-pushed-to-2029/article71851423.ece" target="_blank" rel="noopener noreferrer">BusinessLine Economy &#8599;</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Q16</strong></td>
+                <td><span class="ans-pill">C</span></td>
+                <td>The Chennai Port-Maduravoyal corridor project has been pushed to 2029.</td>
+                <td>
+                  <a class="source-link" href="https://www.thehindubusinessline.com/news/national/national-highway-projects-in-tamil-nadu-delayed-chennai-portmaduravoyal-corridor-pushed-to-2029/article71851423.ece" target="_blank" rel="noopener noreferrer">BusinessLine Economy &#8599;</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Q17</strong></td>
+                <td><span class="ans-pill">C</span></td>
+                <td>Standing Deposit Facility (SDF) absorption was ₹1,28,735.00 crore at 5.75%.</td>
+                <td>
+                  <a class="source-link" href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247" target="_blank" rel="noopener noreferrer">RBI Press Releases &#8599;</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Q18</strong></td>
+                <td><span class="ans-pill">C</span></td>
+                <td>Total overnight segment volume stood at ₹6,88,862.41 crore.</td>
+                <td>
+                  <a class="source-link" href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247" target="_blank" rel="noopener noreferrer">RBI Press Releases &#8599;</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Q19</strong></td>
+                <td><span class="ans-pill">B</span></td>
+                <td>The Reserve Bank of India is established and operated under the Reserve Bank of India Act, 1934.</td>
+                <td>
+                  <a class="source-link" href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248" target="_blank" rel="noopener noreferrer">RBI Press Releases &#8599;</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Q20</strong></td>
+                <td><span class="ans-pill">B</span></td>
+                <td>In the same period last year, there were four funds raising $5.9 billion.</td>
+                <td>
+                  <a class="source-link" href="https://www.livemint.com/companies/pe-firms-1-billion-plus-funds-ramp-up-india-bets-11798082616493.html" target="_blank" rel="noopener noreferrer">Mint Companies &amp; Banking &#8599;</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Q21</strong></td>
+                <td><span class="ans-pill">C</span></td>
+                <td>Four funds raised $5.9 billion in the comparative period last year.</td>
+                <td>
+                  <a class="source-link" href="https://www.livemint.com/companies/pe-firms-1-billion-plus-funds-ramp-up-india-bets-11798082616493.html" target="_blank" rel="noopener noreferrer">Mint Companies &amp; Banking &#8599;</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Q22</strong></td>
+                <td><span class="ans-pill">B</span></td>
+                <td>The SDF absorption rate was 5.75%.</td>
+                <td>
+                  <a class="source-link" href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64247" target="_blank" rel="noopener noreferrer">RBI Press Releases &#8599;</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Q23</strong></td>
+                <td><span class="ans-pill">C</span></td>
+                <td>A total of 719 km of national highway works are under construction in Tamil Nadu.</td>
+                <td>
+                  <a class="source-link" href="https://www.thehindubusinessline.com/news/national/national-highway-projects-in-tamil-nadu-delayed-chennai-portmaduravoyal-corridor-pushed-to-2029/article71851423.ece" target="_blank" rel="noopener noreferrer">BusinessLine Economy &#8599;</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Q24</strong></td>
+                <td><span class="ans-pill">B</span></td>
+                <td>The headquarters of the Reserve Bank of India is located in Mumbai.</td>
+                <td>
+                  <a class="source-link" href="https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=64248" target="_blank" rel="noopener noreferrer">RBI Press Releases &#8599;</a>
+                </td>
+              </tr>
+              <tr>
+                <td><strong>Q25</strong></td>
+                <td><span class="ans-pill">B</span></td>
+                <td>Karnataka&#39;s EV road tax policy changes were cited as a trigger in Shoffr&#39;s collapse.</td>
+                <td>
+                  <a class="source-link" href="https://www.livemint.com/companies/news/bengaluru-shoffr-shutdown-what-is-karnatakas-ev-road-tax-policy-that-ceo-cites-as-trigger-in-cab-startup-s-collapse-11798222206836.html" target="_blank" rel="noopener noreferrer">Mint Companies &amp; Banking &#8599;</a>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+    </section>
+
+    <footer class="doc-footer">
+      <span>FinExam Weekly — Current Affairs Review (Zero-Hallucination Verified Provenance)</span>
+      <span>Edition: 2026-W53 &bull; Rendered: 2026-12-28 00:29 IST</span>
+    </footer>
+  </div>
+</body>
+</html>
