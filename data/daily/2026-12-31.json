@@ -1,0 +1,170 @@
+{
+  "edition_date": "2026-12-31",
+  "rbi_and_regulators": [],
+  "pib_and_schemes": [],
+  "banking_and_economy": [],
+  "reports_indices_appointments": [],
+  "one_liners": [],
+  "mcqs": [
+    {
+      "question_type": "single_choice",
+      "question": "What is the total amount of the fund established by Anglo American for those directly affected by toxic spills in Chile?",
+      "options": {
+        "A": "$50 million",
+        "B": "$100 million",
+        "C": "$200 million",
+        "D": "$500 million",
+        "E": "$1 billion"
+      },
+      "answer": "B",
+      "explanation": "Anglo American established a $100 million fund for individuals directly affected by toxic spills in Chile.",
+      "source_name": "Mint Companies & Banking",
+      "published_date": "2026-12-31",
+      "source_url": "https://www.livemint.com/companies/anglo-american-establishes-100-million-fund-for-those-directly-affected-by-toxic-spills-in-chile-11798655923717.html"
+    },
+    {
+      "question_type": "single_choice",
+      "question": "Which company disabled a previously undisclosed tool in its Claude desktop app that collected information about users' computers?",
+      "options": {
+        "A": "Google",
+        "B": "Microsoft",
+        "C": "Anthropic PBC",
+        "D": "OpenAI",
+        "E": "Anglo American"
+      },
+      "answer": "C",
+      "explanation": "Anthropic PBC disabled a previously undisclosed tracking tool in its Claude desktop app after facing user backlash.",
+      "source_name": "Mint Companies & Banking",
+      "published_date": "2026-12-31",
+      "source_url": "https://www.livemint.com/companies/anthropic-pulls-hidden-tracking-code-after-user-backlash-11798655802834.html"
+    },
+    {
+      "question_type": "multi_statement",
+      "question": "Consider the following statements regarding recent technology sector developments: \nI. Anthropic PBC disabled a tool in its Claude desktop app that collected computer information.\nII. Anglo American established a $100 million fund for toxic spill victims in Chile.\nIII. Anthropic experienced unsuccessful hacking attempts around the same time as a Google AI breach.\nWhich of the statements given above are correct?",
+      "options": {
+        "A": "I and II only",
+        "B": "II and III only",
+        "C": "I and III only",
+        "D": "I, II and III",
+        "E": "None of the above"
+      },
+      "answer": "D",
+      "explanation": "All three statements are accurately derived from the reported news items regarding Anglo American and Anthropic.",
+      "source_name": "Mint Companies & Banking",
+      "published_date": "2026-12-31",
+      "source_url": "https://www.livemint.com/companies/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-11798655746989.html"
+    },
+    {
+      "question_type": "single_choice",
+      "question": "Around the time of which major tech breach did Anthropic experience unsuccessful hacking attempts?",
+      "options": {
+        "A": "Apple AI breach",
+        "B": "Google AI breach",
+        "C": "Microsoft AI breach",
+        "D": "Amazon AI breach",
+        "E": "Meta AI breach"
+      },
+      "answer": "B",
+      "explanation": "Anthropic saw unsuccessful hacking attempts around the same time as a Google AI breach.",
+      "source_name": "Mint Companies & Banking",
+      "published_date": "2026-12-31",
+      "source_url": "https://www.livemint.com/companies/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-11798655746989.html"
+    },
+    {
+      "question_type": "single_choice",
+      "question": "In which country did toxic spills prompt Anglo American to establish a $100 million relief fund?",
+      "options": {
+        "A": "Peru",
+        "B": "Brazil",
+        "C": "Chile",
+        "D": "Argentina",
+        "E": "Colombia"
+      },
+      "answer": "C",
+      "explanation": "Anglo American established a $100 million fund for those directly affected by toxic spills in Chile.",
+      "source_name": "Mint Companies & Banking",
+      "published_date": "2026-12-31",
+      "source_url": "https://www.livemint.com/companies/anglo-american-establishes-100-million-fund-for-those-directly-affected-by-toxic-spills-in-chile-11798655923717.html"
+    },
+    {
+      "question_type": "multi_statement",
+      "question": "Consider the following statements about Anthropic:\nI. The company pulled a hidden tracking code from its Claude desktop app.\nII. The hidden tool collected information about users' computers.\nIII. The discovery of the tool led to spyware accusations and user backlash.\nWhich of the statements given above are correct?",
+      "options": {
+        "A": "I only",
+        "B": "I and II only",
+        "C": "II and III only",
+        "D": "I, II and III",
+        "E": "None"
+      },
+      "answer": "D",
+      "explanation": "Anthropic pulled the hidden tracking code from the Claude desktop app after it collected computer info and triggered spyware backlash.",
+      "source_name": "Mint Companies & Banking",
+      "published_date": "2026-12-31",
+      "source_url": "https://www.livemint.com/companies/anthropic-pulls-hidden-tracking-code-after-user-backlash-11798655802834.html"
+    },
+    {
+      "question_type": "single_choice",
+      "question": "What was the nature of the hacking attempts faced by Anthropic around the time of the Google AI breach?",
+      "options": {
+        "A": "Successful and wide-ranging",
+        "B": "Unsuccessful hacking attempts",
+        "C": "State-sponsored ransomware attacks",
+        "D": "Denial of service attacks",
+        "E": "Data ransom negotiations"
+      },
+      "answer": "B",
+      "explanation": "Sources reported that Anthropic saw unsuccessful hacking attempts around the same time as the Google AI breach.",
+      "source_name": "Mint Companies & Banking",
+      "published_date": "2026-12-31",
+      "source_url": "https://www.livemint.com/companies/exclusiveanthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach-source-says-11798655746989.html"
+    },
+    {
+      "question_type": "single_choice",
+      "question": "What is the name of the desktop application associated with Anthropic's tracking tool controversy?",
+      "options": {
+        "A": "Claude desktop app",
+        "B": "ChatGPT desktop app",
+        "C": "Gemini desktop app",
+        "D": "Copilot desktop app",
+        "E": "Bard desktop app"
+      },
+      "answer": "A",
+      "explanation": "Anthropic disabled the undisclosed tool in its Claude desktop app.",
+      "source_name": "Mint Companies & Banking",
+      "published_date": "2026-12-31",
+      "source_url": "https://www.livemint.com/companies/anthropic-pulls-hidden-tracking-code-after-user-backlash-11798655802834.html"
+    },
+    {
+      "question_type": "single_choice",
+      "question": "Who established a $100 million fund to address toxic spills in Chile?",
+      "options": {
+        "A": "BHP",
+        "B": "Rio Tinto",
+        "C": "Anglo American",
+        "D": "Vale",
+        "E": "Glencore"
+      },
+      "answer": "C",
+      "explanation": "Anglo American established the $100 million fund for those affected by toxic spills in Chile.",
+      "source_name": "Mint Companies & Banking",
+      "published_date": "2026-12-31",
+      "source_url": "https://www.livemint.com/companies/anglo-american-establishes-100-million-fund-for-those-directly-affected-by-toxic-spills-in-chile-11798655923717.html"
+    },
+    {
+      "question_type": "multi_statement",
+      "question": "Consider the following statements regarding the fund set up by Anglo American:\nI. The fund value is $100 million.\nII. It is aimed at people directly affected by toxic spills in Chile.\nIII. It was announced on December 31, 2026.\nWhich of the statements given above are correct?",
+      "options": {
+        "A": "I and II only",
+        "B": "II and III only",
+        "C": "I and III only",
+        "D": "I, II and III",
+        "E": "None of the above"
+      },
+      "answer": "D",
+      "explanation": "All statements regarding the Anglo American fund amount, purpose, location, and publication date are correct.",
+      "source_name": "Mint Companies & Banking",
+      "published_date": "2026-12-31",
+      "source_url": "https://www.livemint.com/companies/anglo-american-establishes-100-million-fund-for-those-directly-affected-by-toxic-spills-in-chile-11798655923717.html"
+    }
+  ]
+}
