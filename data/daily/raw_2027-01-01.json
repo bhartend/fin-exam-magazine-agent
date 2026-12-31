@@ -1,0 +1,122 @@
+{
+  "target_date": "2027-01-01",
+  "fetched_at_ist": "2027-01-01T02:15:15.240269+05:30",
+  "total_items": 2,
+  "feed_status": [
+    {
+      "id": "rbi_press_releases",
+      "name": "RBI Press Releases",
+      "tier": "Tier 1",
+      "url": "https://rbi.org.in/pressreleases_rss.xml",
+      "status": "error",
+      "raw_count": 0,
+      "kept_count": 0,
+      "skipped_invalid_date": 0,
+      "skipped_other_date": 0,
+      "duplicates_removed": 0,
+      "error": "HTTPError: 404 Client Error: Not Found for url: https://rbi.org.in/pressreleases_rss.xml"
+    },
+    {
+      "id": "rbi_notifications",
+      "name": "RBI Notifications",
+      "tier": "Tier 1",
+      "url": "https://rbi.org.in/notifications_rss.xml",
+      "status": "error",
+      "raw_count": 0,
+      "kept_count": 0,
+      "skipped_invalid_date": 0,
+      "skipped_other_date": 0,
+      "duplicates_removed": 0,
+      "error": "HTTPError: 404 Client Error: Not Found for url: https://rbi.org.in/notifications_rss.xml"
+    },
+    {
+      "id": "sebi_press_releases",
+      "name": "SEBI Press Releases",
+      "tier": "Tier 1",
+      "url": "https://www.sebi.gov.in/sebirss.xml",
+      "status": "ok",
+      "raw_count": 30,
+      "kept_count": 0,
+      "skipped_invalid_date": 0,
+      "skipped_other_date": 30,
+      "duplicates_removed": 0,
+      "error": null
+    },
+    {
+      "id": "pib_finance_economy",
+      "name": "PIB Finance & Economy",
+      "tier": "Tier 1",
+      "url": "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3",
+      "status": "error",
+      "raw_count": 0,
+      "kept_count": 0,
+      "skipped_invalid_date": 0,
+      "skipped_other_date": 0,
+      "duplicates_removed": 0,
+      "error": "ConnectionError: HTTPSConnectionPool(host='pib.gov.in', port=443): Max retries exceeded with url: /RssMain.aspx?ModId=6&Lang=1&Regid=3 (Caused by NameResolutionError(\"HTTPSConnection(host='pib.gov.in', port=443): Failed to resolve 'pib.gov.in' ([Errno -5] No address associated with hostname)\"))",
+      "keyword_matched_count": 0,
+      "keyword_unmatched_count": 0
+    },
+    {
+      "id": "mint_economy",
+      "name": "Mint Economy",
+      "tier": "Tier 2",
+      "url": "https://www.livemint.com/rss/economy",
+      "status": "ok",
+      "raw_count": 35,
+      "kept_count": 0,
+      "skipped_invalid_date": 0,
+      "skipped_other_date": 35,
+      "duplicates_removed": 0,
+      "error": null
+    },
+    {
+      "id": "mint_companies_banking",
+      "name": "Mint Companies & Banking",
+      "tier": "Tier 2",
+      "url": "https://www.livemint.com/rss/companies",
+      "status": "ok",
+      "raw_count": 35,
+      "kept_count": 2,
+      "skipped_invalid_date": 0,
+      "skipped_other_date": 33,
+      "duplicates_removed": 0,
+      "error": null
+    },
+    {
+      "id": "businessline_economy",
+      "name": "BusinessLine Economy",
+      "tier": "Tier 2",
+      "url": "https://www.thehindubusinessline.com/economy/feeder/default.rss",
+      "status": "ok",
+      "raw_count": 60,
+      "kept_count": 0,
+      "skipped_invalid_date": 0,
+      "skipped_other_date": 60,
+      "duplicates_removed": 0,
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "source_name": "Mint Companies & Banking",
+      "tier": "Tier 2",
+      "category": "companies_banking",
+      "title": "Indias SpiceJet delays overdue June-quarter results amid funding crisis",
+      "summary": "SPICEJET-INDIA/RESULTS:India's SpiceJet delays overdue June-quarter results amid funding crisis",
+      "published_date": "2027-01-01",
+      "published_time_ist": "02:09:31",
+      "source_url": "https://www.livemint.com/companies/indias-spicejet-delays-overdue-june-quarter-results-amid-funding-crisis-11798749571447.html"
+    },
+    {
+      "source_name": "Mint Companies & Banking",
+      "tier": "Tier 2",
+      "category": "companies_banking",
+      "title": "Indie Film Studio A24 Buys Los Feliz 3 Theatre in Los Angeles",
+      "summary": "Independent film studio A24 has purchased the Los Feliz 3 Theatre in Los Angeles, an Art Deco-style landmark in an east side neighborhood with ties to early Hollywood.",
+      "published_date": "2027-01-01",
+      "published_time_ist": "00:18:46",
+      "source_url": "https://www.livemint.com/companies/indie-film-studio-a24-buys-los-feliz-3-theatre-in-los-angeles-11798742926459.html"
+    }
+  ]
+}
