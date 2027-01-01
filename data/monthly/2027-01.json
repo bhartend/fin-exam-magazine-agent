@@ -1,0 +1,64 @@
+{
+  "mode": "monthly",
+  "edition_date": "2027-01",
+  "edition_title": "FinExam Monthly — Current Affairs Magazine",
+  "period_label": "January 2027",
+  "executive_summary": "This edition covers corporate developments in the Indian banking and corporate sector for January 2027. It highlights the financial reporting delays faced by carriers due to ongoing liquidity challenges.",
+  "key_themes": [
+    "Corporate Financial Results",
+    "Airline Sector Funding Crisis"
+  ],
+  "source_dates": [
+    "2027-01-01",
+    "2027-01-02"
+  ],
+  "source_days_count": 2,
+  "rbi_and_regulators": [],
+  "pib_and_schemes": [],
+  "banking_and_economy": [
+    {
+      "headline": "India's SpiceJet delays overdue June-quarter results amid funding crisis",
+      "summary": "India's SpiceJet has delayed its overdue June-quarter financial results amidst an ongoing funding crisis.",
+      "key_facts": {
+        "circular_ref": null,
+        "amount_outlay": null,
+        "percentage_or_bps": null,
+        "effective_date": null,
+        "limit_or_threshold": null,
+        "committee_or_body": null
+      },
+      "static_link": null,
+      "source_name": "Mint Companies & Banking",
+      "published_date": "2027-01-01",
+      "source_url": "https://www.livemint.com/companies/indias-spicejet-delays-overdue-june-quarter-results-amid-funding-crisis-11798749571447.html"
+    }
+  ],
+  "reports_indices_appointments": [],
+  "one_liners": [
+    {
+      "fact": "India's SpiceJet delayed its overdue June-quarter financial results due to a funding crisis.",
+      "static_link": null,
+      "source_name": "Mint Companies & Banking",
+      "published_date": "2027-01-01",
+      "source_url": "https://www.livemint.com/companies/indias-spicejet-delays-overdue-june-quarter-results-amid-funding-crisis-11798749571447.html"
+    }
+  ],
+  "mcqs": [
+    {
+      "question_type": "single_choice",
+      "question": "Which airline delayed its overdue June-quarter financial results amid a funding crisis?",
+      "options": {
+        "A": "IndiGo",
+        "B": "Air India",
+        "C": "SpiceJet",
+        "D": "Akasa Air",
+        "E": "Vistara"
+      },
+      "answer": "C",
+      "explanation": "SpiceJet delayed its overdue June-quarter financial results due to an ongoing funding crisis.",
+      "source_name": "Mint Companies & Banking",
+      "published_date": "2027-01-01",
+      "source_url": "https://www.livemint.com/companies/indias-spicejet-delays-overdue-june-quarter-results-amid-funding-crisis-11798749571447.html"
+    }
+  ]
+}
